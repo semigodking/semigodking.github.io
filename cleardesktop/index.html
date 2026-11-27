@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearDesktop</title>
+  <link rel="stylesheet" href="/cleardesktop/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/cleardesktop/" data-keep-lang>
+        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="cd_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#14B8A6"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_bg)"/>
+          <rect x="9" y="9" width="13.5" height="13.5" rx="4" fill="#FF7A2F"/>
+          <rect x="25.5" y="9" width="13.5" height="13.5" rx="4" fill="#8B5CF6"/>
+          <rect x="9" y="25.5" width="13.5" height="13.5" rx="4" fill="#FACC15"/>
+          <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4" fill="#22C55E"/>
+        </svg>
+        <span>ClearDesktop</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
+        <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+        <select id="langSelect" class="lang-select" aria-label="Language"></select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <svg width="88" height="88" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="cd_hero" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38BDF8"/>
+            <stop offset="100%" stop-color="#14B8A6"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_hero)"/>
+        <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="10.25" stroke="rgba(255,255,255,0.38)" stroke-width="1.5"/>
+        <rect x="9" y="9" width="13.5" height="13.5" rx="4.2" fill="#FF7A2F"/>
+        <rect x="25.5" y="9" width="13.5" height="13.5" rx="4.2" fill="#8B5CF6"/>
+        <rect x="9" y="25.5" width="13.5" height="13.5" rx="4.2" fill="#FACC15"/>
+        <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4.2" fill="#22C55E"/>
+      </svg>
+      <div class="hero-text">
+        <h1 data-i18n="hero_title">ClearDesktop</h1>
+        <p data-i18n="hero_sub">A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+          <a class="btn" href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 data-i18n="f1_title">Desktop Folder Groups</h3>
+        <p data-i18n="f1_desc">Group loose desktop icons into sleek, resizable cards or merge two icons directly. Drag items in and out anytime—your real desktop files remain untouched.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f2_title">Per-Monitor Independent Paging</h3>
+        <p data-i18n="f2_desc">Every physical monitor maintains its own independent pages and floating dot indicator. Switch pages via mouse wheel, dot hover, or screen-edge dwell.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f3_title">Multi-Monitor Topology Memory</h3>
+        <p data-i18n="f3_desc">Automatically remembers layouts and page counts for each monitor combination (e.g., laptop alone vs. docked dual monitors) with DPI-aware scaling.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f4_title">Native Shell Integration</h3>
+        <p data-i18n="f4_desc">Full Windows Explorer context menu, Recycle Bin, Undo, keyboard navigation, and instant restoration of the native Windows desktop on exit.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f5_title">Smart Clean &amp; Auto Arrange</h3>
+        <p data-i18n="f5_desc">Organize cluttered desktops into categorized groups in one click, or lock card positions and snap cleanly to a 16px micro-grid.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f6_title">100% Offline &amp; Zero Telemetry</h3>
+        <p data-i18n="f6_desc">No network requests, no analytics, no ads, and no cloud uploads. All layouts stay strictly on your local PC.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Semigod · ClearDesktop</span>
+    <div class="nav-links">
+      <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+      <a href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+    </div>
+  </footer>
+
+  <script src="/cleardesktop/i18n.js"></script>
+  <script>
+    const T = {
+      en: {
+        page_title: "ClearDesktop — Windows Desktop Organizer",
+        nav_overview: "Overview", nav_privacy: "Privacy Policy", nav_licenses: "Third-Party Notices",
+        hero_title: "ClearDesktop",
+        hero_sub: "A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.",
+        f1_title: "Desktop Folder Groups", f1_desc: "Group loose desktop icons into sleek, resizable cards or merge two icons directly. Drag items in and out anytime—your real desktop files remain untouched.",
+        f2_title: "Per-Monitor Independent Paging", f2_desc: "Every physical monitor maintains its own independent pages and floating dot indicator. Switch pages via mouse wheel, dot hover, or screen-edge dwell.",
+        f3_title: "Multi-Monitor Topology Memory", f3_desc: "Automatically remembers layouts and page counts for each monitor combination (e.g., laptop alone vs. docked dual monitors) with DPI-aware scaling.",
+        f4_title: "Native Shell Integration", f4_desc: "Full Windows Explorer context menu, Recycle Bin, Undo, keyboard navigation, and instant restoration of the native Windows desktop on exit.",
+        f5_title: "Smart Clean & Auto Arrange", f5_desc: "Organize cluttered desktops into categorized groups in one click, or lock card positions and snap cleanly to a 16px micro-grid.",
+        f6_title: "100% Offline & Zero Telemetry", f6_desc: "No network requests, no analytics, no ads, and no cloud uploads. All layouts stay strictly on your local PC."
+      },
+      "zh-Hans": {
+        page_title: "ClearDesktop — 轻量高效的 Windows 桌面整理工具",
+        nav_overview: "产品介绍", nav_privacy: "隐私说明", nav_licenses: "第三方说明",
+        hero_title: "ClearDesktop",
+        hero_sub: "轻量、贴近 Windows 原生手感的桌面图标分组整理工具：支持桌面分组卡片、每台物理屏独立分页与多屏拓扑布局记忆。",
+        f1_title: "桌面分组卡片", f1_desc: "将散落图标收纳进可自由调整大小的半透明分组卡片，或直接拖放合并新建分组；随时拖入拖出，桌面真实文件完全同步。",
+        f2_title: "每屏独立分页", f2_desc: "每台物理显示器独立维护自己的分页与底部圆点指示器，支持鼠标滚轮、拖拽悬停圆点（含新建页）及边缘停顿翻页。",
+        f3_title: "多屏拓扑记忆", f3_desc: "自动识别单屏/双屏/外接显示器组合并分别保存各自布局与总页数，跨屏拖拽实时适配不同 DPI 缩放比。",
+        f4_title: "原生 Shell 深度集成", f4_desc: "完整保留 Windows 资源管理器右键菜单、回收站、撤销与键盘导航；退出软件即刻无损恢复原生桌面视图。",
+        f5_title: "一键整理与位置锁定", f5_desc: "一键按类型智能归纳桌面图标，支持锁定分组位置与尺寸，并按 16px 微网格整齐吸附。",
+        f6_title: "纯本地运行 · 零遥测", f6_desc: "无任何网络通信、无统计分析、无广告、不上传任何数据，所有配置与布局仅保存在本机。"
+      },
+      "zh-Hant": {
+        page_title: "ClearDesktop — 輕量高效的 Windows 桌面整理工具",
+        nav_overview: "產品介紹", nav_privacy: "隱私說明", nav_licenses: "第三方說明",
+        hero_title: "ClearDesktop",
+        hero_sub: "輕量、貼近 Windows 原生手感的桌面圖示分組整理工具：支援桌面分組卡片、每台實體螢幕獨立分頁與多螢幕拓撲佈局記憶。",
+        f1_title: "桌面分組卡片", f1_desc: "將散落圖示收納進可自由調整大小的半透明分組卡片，或直接拖放合併新建分組；隨時拖入拖出，桌面真實檔案完全同步。",
+        f2_title: "每螢幕獨立分頁", f2_desc: "每台實體顯示器獨立維護自己的分頁與底部圓點指示器，支援滑鼠滾輪、拖曳懸停圓點（含新建頁）及邊緣停頓翻頁。",
+        f3_title: "多螢幕拓撲記憶", f3_desc: "自動識別單螢幕／雙螢幕／外接顯示器組合並分別儲存各自佈局與總頁數，跨螢幕拖曳即時適配不同 DPI 縮放比。",
+        f4_title: "原生 Shell 深度整合", f4_desc: "完整保留 Windows 檔案總管右鍵選單、資源回收筒、復原與鍵盤導覽；結束軟體即刻無損恢復原生桌面檢視。",
+        f5_title: "一鍵整理與位置鎖定", f5_desc: "一鍵依類型智慧歸納桌面圖示，支援鎖定分組位置與尺寸，並依 16px 微網格整齊吸附。",
+        f6_title: "純本機執行 · 零遙測", f6_desc: "無任何網路連線、無統計分析、無廣告、不上傳任何資料，所有設定與佈局僅儲存在本機。"
+      },
+      ja: {
+        page_title: "ClearDesktop — Windows デスクトップ整理ツール",
+        nav_overview: "概要", nav_privacy: "プライバシーポリシー", nav_licenses: "サードパーティ通知",
+        hero_title: "ClearDesktop",
+        hero_sub: "スマートなフォルダグループ、モニター別の独立ページング、マルチモニター構成の記憶機能を備えた軽量な Windows デスクトップ整理アプリ。",
+        f1_title: "デスクトップグループ", f1_desc: "散らばったアイコンをリサイズ可能なカードにまとめたり、アイコン同士を重ねてグループ化できます。ファイル本体はそのまま維持されます。",
+        f2_title: "モニター別独立ページング", f2_desc: "各物理モニターが独自のページとドットインジケーターを持ち、ホイールやドットホバー、画面端での静止でページを切り替えられます。",
+        f3_title: "マルチモニター構成の記憶", f3_desc: "接続されたモニターの組み合わせごとにレイアウトとページ数を記憶し、DPI の異なる画面間でも自然なサイズで表示します。",
+        f4_title: "Windows シェル完全統合", f4_desc: "標準の右クリックメニュー、ごみ箱、元に戻す、キーボード操作に対応。アプリを終了すると標準のデスクトップに即座に戻ります。",
+        f5_title: "スマート整理と位置固定", f5_desc: "ワンクリックで種類別にグループ化。グループの位置固定や 16px マイクログリッドへのスナップに対応しています。",
+        f6_title: "完全オフライン・テレメトリなし", f6_desc: "ネットワーク通信、解析、広告、クラウド送信は一切ありません。すべてのデータはローカル PC 内にのみ保存されます。"
+      },
+      ko: {
+        page_title: "ClearDesktop — Windows 바탕 화면 정리 도구",
+        nav_overview: "소개", nav_privacy: "개인정보 처리방침", nav_licenses: "타사 라이선스",
+        hero_title: "ClearDesktop",
+        hero_sub: "스마트 폴더 그룹, 모니터별 독립 페이징, 다중 모니터 토폴로지 기억 기능을 갖춘 가벼운 Windows 바탕 화면 정리 앱입니다.",
+        f1_title: "바탕 화면 폴더 그룹", f1_desc: "아이콘을 크기 조절 가능한 그룹 카드에 정리하거나 아이콘을 겹쳐 새 그룹을 만드세요. 실제 파일은 안전하게 동기화됩니다.",
+        f2_title: "모니터별 독립 페이징", f2_desc: "각 물리 모니터가 독립적인 페이지와 하단 점 표시기를 유지하며, 마우스 휠, 점 호버, 가장자리 대기로 페이지를 전환합니다.",
+        f3_title: "다중 모니터 토폴로지 기억", f3_desc: "모니터 연결 조합별로 레이아웃과 페이지 수를 자동 저장하며 DPI 배율에 맞춰 깔끔하게 표시합니다.",
+        f4_title: "기본 Shell 통합", f4_desc: "Windows 탐색기 오른쪽 클릭 메뉴, 휴지통, 실행 취소, 키보드 탐색을 지원하며 종료 시 기본 바탕 화면을 즉시 복원합니다.",
+        f5_title: "스마트 정리 및 위치 잠금", f5_desc: "한 번의 클릭으로 바탕 화면을 분류 정리하고 그룹 위치/크기를 잠그거나 16px 그리드에 맞출 수 있습니다.",
+        f6_title: "100% 오프라인 · 원격 측정 없음", f6_desc: "네트워크 요청, 분석, 광고, 데이터 업로드가 전혀 없으며 모든 설정은 로컬 PC에만 저장됩니다."
+      },
+      de: {
+        page_title: "ClearDesktop — Windows-Desktop-Organizer",
+        nav_overview: "Übersicht", nav_privacy: "Datenschutz", nav_licenses: "Drittanbieter-Hinweise",
+        hero_title: "ClearDesktop",
+        hero_sub: "Ein schlanker Windows-Desktop-Organizer mit Ordnergruppen, unabhängiger Seitenverwaltung pro Monitor und Multi-Monitor-Topologie.",
+        f1_title: "Desktop-Ordnergruppen", f1_desc: "Organisieren Sie Symbole in anpassbaren Gruppenkarten oder führen Sie zwei Symbole per Drag & Drop zusammen.",
+        f2_title: "Seiten pro Monitor", f2_desc: "Jeder physische Monitor verwaltet eigene Seiten und eine Punkt-Anzeige – steuerbar per Mausrad, Punkt-Hover oder Randverweilen.",
+        f3_title: "Multi-Monitor-Profile", f3_desc: "Speichert Layouts und Seitenzahlen automatisch für jede Monitorkombination inklusive DPI-Anpassung.",
+        f4_title: "Native Shell-Integration", f4_desc: "Vollständiges Windows-Kontextmenü, Papierkorb, Rückgängig und sofortige Wiederherstellung beim Beenden.",
+        f5_title: "Smart Clean & Raster", f5_desc: "Automatisches Sortieren in Kategorien, Fixieren von Gruppen und präzises 16-px-Mikroraster.",
+        f6_title: "100 % Offline & Keine Telemetrie", f6_desc: "Keine Netzwerkverbindungen, keine Analysen, keine Werbung. Alle Daten bleiben lokal auf Ihrem PC."
+      },
+      fr: {
+        page_title: "ClearDesktop — Organiseur de bureau Windows",
+        nav_overview: "Présentation", nav_privacy: "Confidentialité", nav_licenses: "Licences tierces",
+        hero_title: "ClearDesktop",
+        hero_sub: "Un organiseur de bureau Windows léger avec groupes de dossiers, pagination indépendante par écran et mémorisation multi-écrans.",
+        f1_title: "Groupes de bureau", f1_desc: "Regroupez vos icônes dans des cartes redimensionnables ou fusionnez deux icônes par glisser-déposer.",
+        f2_title: "Pagination par écran", f2_desc: "Chaque écran possède ses propres pages, accessibles à la molette, via les points ou sur les bords.",
+        f3_title: "Mémoire multi-écrans", f3_desc: "Mémorise automatiquement vos dispositions pour chaque configuration d'écrans avec gestion DPI.",
+        f4_title: "Intégration Shell native", f4_desc: "Menu contextuel Windows complet, Corbeille, Annuler et restauration immédiate à la fermeture.",
+        f5_title: "Nettoyage intelligent", f5_desc: "Classement automatique en un clic, verrouillage de position et alignement sur grille 16 px.",
+        f6_title: "100 % hors ligne", f6_desc: "Aucune requête réseau, aucune télémétrie, aucune publicité. Tout reste en local sur votre PC."
+      },
+      es: {
+        page_title: "ClearDesktop — Organizador de escritorio para Windows",
+        nav_overview: "Inicio", nav_privacy: "Privacidad", nav_licenses: "Licencias de terceros",
+        hero_title: "ClearDesktop",
+        hero_sub: "Un organizador de escritorio ligero para Windows con grupos de carpetas, paginación independiente por monitor y memoria multi-monitor.",
+        f1_title: "Grupos de escritorio", f1_desc: "Agrupa iconos en tarjetas redimensionables o combina dos iconos arrastrándolos entre sí.",
+        f2_title: "Paginación por monitor", f2_desc: "Cada monitor físico mantiene sus propias páginas y puntos indicadores, con rueda del ratón o bordes.",
+        f3_title: "Memoria multi-monitor", f3_desc: "Recuerda automáticamente diseños y páginas para cada combinación de pantallas con escala DPI.",
+        f4_title: "Integración nativa", f4_desc: "Menú contextual completo de Windows, Papelera, Deshacer y restauración inmediata al salir.",
+        f5_title: "Limpieza inteligente", f5_desc: "Organiza por categorías en un clic, bloquea posiciones y ajusta a una microcuadrícula de 16 px.",
+        f6_title: "100 % sin conexión", f6_desc: "Sin tráfico de red, sin telemetría ni anuncios. Todos los datos permanecen en tu PC."
+      },
+      it: {
+        page_title: "ClearDesktop — Organizzatore desktop per Windows",
+        nav_overview: "Panoramica", nav_privacy: "Privacy", nav_licenses: "Licenze di terze parti",
+        hero_title: "ClearDesktop",
+        hero_sub: "Un organizzatore desktop leggero per Windows con gruppi di cartelle, paginazione indipendente per monitor e memoria multi-monitor.",
+        f1_title: "Gruppi sul desktop", f1_desc: "Raccogli le icone in schede ridimensionabili o unisci due icone trascinandole.",
+        f2_title: "Paginazione per monitor", f2_desc: "Ogni monitor gestisce le proprie pagine tramite rotellina, indicatori o bordi dello schermo.",
+        f3_title: "Memoria multi-monitor", f3_desc: "Ricorda automaticamente i layout per ogni configurazione di schermi con supporto DPI.",
+        f4_title: "Integrazione Shell nativa", f4_desc: "Menu contestuale Windows completo, Cestino, Annulla e ripristino immediato all'uscita.",
+        f5_title: "Pulizia intelligente", f5_desc: "Organizza in un clic, blocca la posizione dei gruppi e allinea alla microgriglia da 16 px.",
+        f6_title: "100% offline", f6_desc: "Nessuna connessione di rete, nessuna telemetria o pubblicità. Tutto resta sul tuo PC."
+      },
+      nl: {
+        page_title: "ClearDesktop — Windows Bureaublad-organizer",
+        nav_overview: "Overzicht", nav_privacy: "Privacybeleid", nav_licenses: "Licenties van derden",
+        hero_title: "ClearDesktop",
+        hero_sub: "Een lichte Windows-bureaubladorganizer met mapgroepen, onafhankelijke paginering per monitor en multi-monitorgeheugen.",
+        f1_title: "Bureaubladgroepen", f1_desc: "Groepeer pictogrammen in aanpasbare kaarten of voeg twee pictogrammen samen.",
+        f2_title: "Paginering per monitor", f2_desc: "Elke monitor heeft eigen pagina's, te bedienen via muiswiel, stippen of schermranden.",
+        f3_title: "Multi-monitorgeheugen", f3_desc: "Onthoudt automatisch indelingen per schermconfiguratie met DPI-schaling.",
+        f4_title: "Native Shell-integratie", f4_desc: "Volledig Windows-contextmenu, Prullenbak, Ongedaan maken en herstel bij afsluiten.",
+        f5_title: "Slim opschonen", f5_desc: "Deel met één klik in op categorie, vergrendel groepen en lijn uit op een 16px-raster.",
+        f6_title: "100% offline", f6_desc: "Geen netwerkverkeer, geen telemetrie of advertenties. Alles blijft lokaal op uw pc."
+      },
+      "pt-BR": {
+        page_title: "ClearDesktop — Organizador de Área de Trabalho do Windows",
+        nav_overview: "Visão Geral", nav_privacy: "Privacidade", nav_licenses: "Licenças de Terceiros",
+        hero_title: "ClearDesktop",
+        hero_sub: "Um organizador leve para área de trabalho do Windows com grupos de pastas, paginação independente por monitor e memória multi-monitor.",
+        f1_title: "Grupos na Área de Trabalho", f1_desc: "Agrupe ícones em cartões redimensionáveis ou mescle dois ícones diretamente.",
+        f2_title: "Paginação por Monitor", f2_desc: "Cada monitor mantém suas próprias páginas, alternáveis por roda do mouse, pontos ou bordas.",
+        f3_title: "Memória Multi-Monitor", f3_desc: "Salva layouts automaticamente para cada combinação de monitores com escala DPI.",
+        f4_title: "Integração Nativa", f4_desc: "Menu de contexto completo do Windows, Lixeira, Desfazer e restauração imediata ao sair.",
+        f5_title: "Limpeza Inteligente", f5_desc: "Organize em um clique, bloqueie posições e alinhe em uma micrograde de 16 px.",
+        f6_title: "100% Offline", f6_desc: "Sem rede, sem telemetria e sem anúncios. Todos os dados permanecem no seu PC."
+      }
+    };
+    window.ClearDesktopI18n.init(T);
+  </script>
+</body>
+</html>

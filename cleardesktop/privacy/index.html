@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearDesktop — Privacy Policy</title>
+  <link rel="stylesheet" href="/cleardesktop/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/cleardesktop/" data-keep-lang>
+        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="cd_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#14B8A6"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_bg)"/>
+          <rect x="9" y="9" width="13.5" height="13.5" rx="4" fill="#FF7A2F"/>
+          <rect x="25.5" y="9" width="13.5" height="13.5" rx="4" fill="#8B5CF6"/>
+          <rect x="9" y="25.5" width="13.5" height="13.5" rx="4" fill="#FACC15"/>
+          <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4" fill="#22C55E"/>
+        </svg>
+        <span>ClearDesktop</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
+        <a class="active" href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+        <select id="langSelect" class="lang-select" aria-label="Language"></select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-card" id="privacyContent"></article>
+  </main>
+
+  <footer>
+    <span>© 2026 Semigod · ClearDesktop</span>
+    <div class="nav-links">
+      <a href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
+      <a href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+    </div>
+  </footer>
+
+  <script src="/cleardesktop/i18n.js"></script>
+  <script>
+    const NAV = {
+      en: { page_title: "ClearDesktop — Privacy Policy", nav_overview: "Overview", nav_privacy: "Privacy Policy", nav_licenses: "Third-Party Notices" },
+      "zh-Hans": { page_title: "ClearDesktop — 隐私政策", nav_overview: "产品介绍", nav_privacy: "隐私说明", nav_licenses: "第三方说明" },
+      "zh-Hant": { page_title: "ClearDesktop — 隱私權政策", nav_overview: "產品介紹", nav_privacy: "隱私說明", nav_licenses: "第三方說明" },
+      ja: { page_title: "ClearDesktop — プライバシーポリシー", nav_overview: "概要", nav_privacy: "プライバシーポリシー", nav_licenses: "サードパーティ通知" },
+      ko: { page_title: "ClearDesktop — 개인정보 처리방침", nav_overview: "소개", nav_privacy: "개인정보 처리방침", nav_licenses: "타사 라이선스" },
+      de: { page_title: "ClearDesktop — Datenschutzerklärung", nav_overview: "Übersicht", nav_privacy: "Datenschutz", nav_licenses: "Drittanbieter-Hinweise" },
+      fr: { page_title: "ClearDesktop — Politique de confidentialité", nav_overview: "Présentation", nav_privacy: "Confidentialité", nav_licenses: "Licences tierces" },
+      es: { page_title: "ClearDesktop — Política de privacidad", nav_overview: "Inicio", nav_privacy: "Privacidad", nav_licenses: "Licencias de terceros" },
+      it: { page_title: "ClearDesktop — Informativa sulla privacy", nav_overview: "Panoramica", nav_privacy: "Privacy", nav_licenses: "Licenze di terze parti" },
+      nl: { page_title: "ClearDesktop — Privacybeleid", nav_overview: "Overzicht", nav_privacy: "Privacybeleid", nav_licenses: "Licenties van derden" },
+      "pt-BR": { page_title: "ClearDesktop — Política de Privacidade", nav_overview: "Visão Geral", nav_privacy: "Privacidade", nav_licenses: "Licenças de Terceiros" }
+    };
+
+    const BODY = {
+      "zh-Hans": `
+        <h1>ClearDesktop 隐私说明</h1>
+        <div class="doc-meta">最后更新：2026-11-26 · 适用版本：1.2.0 及以后</div>
+        <div class="highlight-box"><strong>简要说明：ClearDesktop 不进行任何网络通信，不收集、不上传、不共享任何数据。</strong><br/>应用处理的全部信息都保存在您自己电脑的本地目录中，从不离开您的设备，开发者也无法访问。</div>
+        <h2>一、应用处理哪些信息</h2>
+        <p>为了把桌面图标组织成分组并记住多屏布局，ClearDesktop 仅在本机读取和保存以下信息：</p>
+        <table>
+          <thead><tr><th>类别</th><th>具体内容</th><th>用途</th></tr></thead>
+          <tbody>
+            <tr><td>桌面项目信息</td><td>桌面目录中文件与文件夹的路径、名称</td><td>在分组卡片中显示图标，并记住所属分组</td></tr>
+            <tr><td>布局信息</td><td>分组位置、尺寸、页码、每屏总页数、锁定状态与排序</td><td>重启后完整恢复您的桌面布局</td></tr>
+            <tr><td>显示器配置</td><td>各显示器的分辨率、位置、工作区范围</td><td>多显示器下为每套屏幕组合分别记住布局</td></tr>
+            <tr><td>偏好设置</td><td>界面语言、图标大小、是否开机自启、是否隐藏原生图标</td><td>保存您的使用偏好</td></tr>
+            <tr><td>诊断日志</td><td>运行事件与错误（可能包含被操作的文件路径）</td><td>本地排查问题</td></tr>
+          </tbody>
+        </table>
+        <p>应用<strong>不会</strong>读取任何文件的内容，仅读取文件名、路径以及显示图标和悬浮提示所需的系统元数据。</p>
+        <h2>二、信息保存在哪里</h2>
+        <p>全部数据保存在当前用户的本地应用数据目录中，仅您本人及以您身份运行的程序可访问：</p>
+        <pre>%APPDATA%\\ClearDesk\\
+├── config.json            布局与偏好设置
+├── config.json.bak        上一代备份
+├── config.json.corrupt-*  异常配置备份
+└── app.log                本地诊断日志</pre>
+        <h2>三、信息会被发送到哪里</h2>
+        <p><strong>不会被发送到任何地方。</strong>ClearDesktop 不包含遥测、分析、崩溃上报、广告或第三方追踪 SDK，也不请求任何网络权限。您可使用防火墙或网络监控工具自行验证。</p>
+        <h2>四、系统权限与原生桌面说明</h2>
+        <ul>
+          <li><strong>完全信任权限（<code>runFullTrust</code>）</strong>：用于嵌入 Windows 桌面层（WorkerW）、调用 Windows Shell 获取原生右键菜单与图标，以及管理桌面目录文件，绝不用于网络通信或访问无关个人数据。</li>
+          <li><strong>隐藏原生桌面图标</strong>：仅用于避免图标重叠，默认不强行锁定；应用正常退出、注销或关机时会自动恢复原生图标。</li>
+        </ul>
+        <h2>五、如何删除您的数据</h2>
+        <p>在“设置 → 应用”中卸载 ClearDesktop，并手动删除 <code>%APPDATA%\\ClearDesk\\</code> 目录即可清除全部配置与日志；卸载不会影响您桌面上的任何文件。</p>
+      `,
+      "zh-Hant": `
+        <h1>ClearDesktop 隱私說明</h1>
+        <div class="doc-meta">最後更新：2026-11-26 · 適用版本：1.2.0 及以後</div>
+        <div class="highlight-box"><strong>簡要說明：ClearDesktop 不進行任何網路通訊，不收集、不上傳、不共享任何資料。</strong><br/>應用程式處理的所有資訊皆儲存在您本機目錄中，從不離開您的裝置，開發者亦無法存取。</div>
+        <h2>一、應用程式處理哪些資訊</h2>
+        <table>
+          <thead><tr><th>類別</th><th>具體內容</th><th>用途</th></tr></thead>
+          <tbody>
+            <tr><td>桌面項目資訊</td><td>桌面目錄中檔案與資料夾的路徑、名稱</td><td>在分組卡片中顯示圖示並記錄所屬分組</td></tr>
+            <tr><td>佈局資訊</td><td>分組位置、尺寸、頁碼、每螢幕總頁數、鎖定狀態與排序</td><td>重新啟動後恢復桌面佈局</td></tr>
+            <tr><td>顯示器設定</td><td>各顯示器的解析度、位置與工作區範圍</td><td>多螢幕環境下分別記住每組螢幕配置</td></tr>
+            <tr><td>偏好設定</td><td>介面語言、圖示大小、開機自啟、是否隱藏原生圖示</td><td>儲存您的使用偏好</td></tr>
+            <tr><td>診斷日誌</td><td>執行事件與錯誤（可能含操作檔案路徑）</td><td>本機問題排查</td></tr>
+          </tbody>
+        </table>
+        <h2>二、資料儲存位置</h2>
+        <pre>%APPDATA%\\ClearDesk\\ (config.json, config.json.bak, app.log)</pre>
+        <h2>三、資料傳輸與系統權限</h2>
+        <p><strong>不傳送至任何外部伺服器。</strong>無遙測、無分析、無廣告，亦無網路權限。<code>runFullTrust</code> 僅用於嵌入 Windows 桌面層、呼叫 Shell 介面與管理桌面項目；退出時自動恢復 Windows 原生桌面檢視。</p>
+        <h2>四、如何刪除資料</h2>
+        <p>解除安裝 ClearDesktop 並刪除 <code>%APPDATA%\\ClearDesk\\</code> 目錄即可清除全部設定與日誌，不會影響桌面上的任何檔案。</p>
+      `,
+      en: `
+        <h1>ClearDesktop Privacy Policy</h1>
+        <div class="doc-meta">Last updated: 2026-11-26 · Applies to version 1.2.0 and later</div>
+        <div class="highlight-box"><strong>Summary: ClearDesktop makes zero network requests and never collects, uploads, or shares any data.</strong><br/>All information processed by the app stays locally on your PC and never leaves your device.</div>
+        <h2>1. Information Processed Locally</h2>
+        <p>To organize desktop icons into groups and remember multi-monitor layouts, ClearDesktop reads and stores only:</p>
+        <table>
+          <thead><tr><th>Category</th><th>Details</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Desktop Items</td><td>File and folder paths/names in your Desktop directory</td><td>Display icons inside groups and remember group membership</td></tr>
+            <tr><td>Layout Data</td><td>Group positions, sizes, page indices, per-monitor page counts, lock &amp; sort state</td><td>Restore your desktop layout across restarts</td></tr>
+            <tr><td>Display Topology</td><td>Monitor resolutions, coordinates, and work areas</td><td>Remember independent layouts per monitor setup</td></tr>
+            <tr><td>Preferences</td><td>UI language, icon size, auto-start, native icon visibility</td><td>Persist your preferences</td></tr>
+            <tr><td>Diagnostics</td><td>Local runtime events and errors (may include file paths)</td><td>Local troubleshooting</td></tr>
+          </tbody>
+        </table>
+        <p>ClearDesktop <strong>never</strong> reads the contents of your files—only file names, paths, and basic Windows Shell metadata.</p>
+        <h2>2. Where Data Is Stored</h2>
+        <pre>%APPDATA%\\ClearDesk\\
+├── config.json            Layout &amp; preferences
+├── config.json.bak        Previous backup
+├── config.json.corrupt-*  Unparseable config backup
+└── app.log                Local diagnostic log</pre>
+        <h2>3. Network &amp; Third-Party Sharing</h2>
+        <p><strong>Nothing is sent anywhere.</strong> ClearDesktop has no telemetry, analytics, crash reporting, ads, or network permissions.</p>
+        <h2>4. System Capabilities</h2>
+        <p>The app declares <code>runFullTrust</code> solely to embed into the Windows desktop layer (<code>WorkerW</code>), invoke Windows Shell context menus/icons, and manage files on your Desktop. Exiting ClearDesktop automatically restores the native Windows desktop view.</p>
+        <h2>5. Deleting Your Data</h2>
+        <p>Uninstall ClearDesktop via Windows Settings and delete <code>%APPDATA%\\ClearDesk\\</code>. Your actual desktop files are never deleted by uninstalling.</p>
+      `
+    };
+
+    const EXTRA = {
+      ja: {
+        title: "ClearDesktop プライバシーポリシー",
+        meta: "最終更新: 2026-11-26 · 対象バージョン: 1.2.0 以降",
+        sum: "<strong>概要：ClearDesktop はネットワーク通信を一切行わず、データを収集・送信・共有しません。</strong><br/>すべての設定とレイアウトはお使いの PC 内にのみ保存されます。",
+        h1: "1. ローカルで扱う情報",
+        p1: "デスクトップ上のファイル名・パス、グループ配置やページ構成、モニター解像度、アプリ設定、およびローカル診断ログ（<code>%APPDATA%\\ClearDesk\\</code>）のみを扱います。ファイルの中身は読み取りません。",
+        h2: "2. 外部送信とシステム権限",
+        p2: "テレメトリ、広告、外部通信はありません。<code>runFullTrust</code> 権限はデスクトップ層への埋め込みおよび Windows シェル連携のためだけに使用されます。終了時には標準のデスクトップ表示が復元されます。"
+      },
+      ko: {
+        title: "ClearDesktop 개인정보 처리방침",
+        meta: "최종 업데이트: 2026-11-26 · 적용 버전: 1.2.0 이상",
+        sum: "<strong>요약: ClearDesktop은 네트워크 통신을 전혀 하지 않으며 어떠한 데이터도 수집·업로드·공유하지 않습니다.</strong><br/>모든 정보는 사용자의 로컬 PC에만 저장됩니다.",
+        h1: "1. 로컬에서 처리하는 정보",
+        p1: "바탕 화면 파일 경로·이름, 그룹 및 페이지 레이아웃, 모니터 해상도, 앱 설정, 로컬 진단 로그(<code>%APPDATA%\\ClearDesk\\</code>)만 저장하며 파일 내용은 읽지 않습니다.",
+        h2: "2. 외부 전송 및 시스템 권한",
+        p2: "원격 측정, 분석, 광고 및 네트워크 권한이 없습니다. <code>runFullTrust</code>는 Windows 바탕 화면 통합 및 Shell 메뉴 호출에만 사용되며 종료 시 기본 바탕 화면이 복원됩니다."
+      },
+      de: {
+        title: "ClearDesktop Datenschutzerklärung",
+        meta: "Stand: 2026-11-26 · Gilt ab Version 1.2.0",
+        sum: "<strong>Kurzfassung: ClearDesktop führt keinerlei Netzwerkkommunikation durch und sammelt oder überträgt keine Daten.</strong><br/>Alle Einstellungen verbleiben lokal auf Ihrem PC.",
+        h1: "1. Lokal verarbeitete Daten",
+        p1: "Es werden ausschließlich Desktop-Dateipfade, Gruppen-/Seitenlayouts, Monitor-Topologien, Einstellungen und lokale Logs unter <code>%APPDATA%\\ClearDesk\\</code> gespeichert. Dateiinhalte werden nicht gelesen.",
+        h2: "2. Keine Übertragung & Berechtigungen",
+        p2: "Keine Telemetrie, keine Werbung, keine Cloud-Anbindung. <code>runFullTrust</code> dient ausschließlich der Windows-Desktop- und Shell-Integration."
+      },
+      fr: {
+        title: "ClearDesktop — Politique de confidentialité",
+        meta: "Mise à jour : 2026-11-26 · Version 1.2.0 et ultérieures",
+        sum: "<strong>Résumé : ClearDesktop n'effectue aucune communication réseau et ne collecte ni ne partage aucune donnée.</strong><br/>Toutes les données restent strictement locales.",
+        h1: "1. Données traitées localement",
+        p1: "Seuls les chemins du Bureau, la disposition des groupes et pages, la configuration des écrans, vos préférences et journaux locaux (<code>%APPDATA%\\ClearDesk\\</code>) sont enregistrés. Le contenu des fichiers n'est jamais lu.",
+        h2: "2. Réseau et autorisations",
+        p2: "Aucune télémétrie ni publicité. La capacité <code>runFullTrust</code> sert uniquement à l'intégration au Bureau Windows et au menu contextuel Shell."
+      },
+      es: {
+        title: "ClearDesktop — Política de privacidad",
+        meta: "Última actualización: 2026-11-26 · Versión 1.2.0 y posteriores",
+        sum: "<strong>Resumen: ClearDesktop no realiza conexiones de red ni recopila o comparte datos.</strong><br/>Toda la información permanece en tu equipo local.",
+        h1: "1. Información procesada localmente",
+        p1: "Solo se guardan rutas del Escritorio, diseño de grupos y páginas, configuración de monitores, preferencias y registros locales en <code>%APPDATA%\\ClearDesk\\</code>. Nunca se lee el contenido de los archivos.",
+        h2: "2. Red y permisos",
+        p2: "Sin telemetría ni anuncios. El permiso <code>runFullTrust</code> se usa exclusivamente para integrar el escritorio de Windows y el menú Shell."
+      },
+      it: {
+        title: "ClearDesktop — Informativa sulla privacy",
+        meta: "Ultimo aggiornamento: 2026-11-26 · Versione 1.2.0 e successive",
+        sum: "<strong>Sintesi: ClearDesktop non effettua comunicazioni di rete e non raccoglie né condivide alcun dato.</strong><br/>Tutti i dati restano localmente sul tuo PC.",
+        h1: "1. Dati trattati localmente",
+        p1: "Vengono salvati solo percorsi del Desktop, layout di gruppi/pagine, configurazione dei monitor, preferenze e log locali in <code>%APPDATA%\\ClearDesk\\</code>. Il contenuto dei file non viene mai letto.",
+        h2: "2. Rete e permessi",
+        p2: "Nessuna telemetria o pubblicità. Il permesso <code>runFullTrust</code> serve solo per l'integrazione con il desktop di Windows."
+      },
+      nl: {
+        title: "ClearDesktop — Privacybeleid",
+        meta: "Bijgewerkt: 2026-11-26 · Versie 1.2.0 en nieuwer",
+        sum: "<strong>Samenvatting: ClearDesktop maakt geen netwerkverbindingen en verzamelt of deelt geen gegevens.</strong><br/>Alles blijft lokaal op uw pc.",
+        h1: "1. Lokaal verwerkte gegevens",
+        p1: "Alleen bureaubladpaden, groeps-/pagina-indelingen, monitorconfiguraties, voorkeuren en lokale logboeken in <code>%APPDATA%\\ClearDesk\\</code> worden opgeslagen.",
+        h2: "2. Netwerk en machtigingen",
+        p2: "Geen telemetrie of advertenties. <code>runFullTrust</code> wordt uitsluitend gebruikt voor Windows-bureaubladintegratie."
+      },
+      "pt-BR": {
+        title: "ClearDesktop — Política de Privacidade",
+        meta: "Atualizado em: 2026-11-26 · Versão 1.2.0 e posteriores",
+        sum: "<strong>Resumo: O ClearDesktop não faz conexões de rede e nunca coleta ou compartilha dados.</strong><br/>Tudo permanece localmente no seu computador.",
+        h1: "1. Dados processados localmente",
+        p1: "Apenas caminhos da Área de Trabalho, layouts de grupos e páginas, topologia de monitores, preferências e logs locais em <code>%APPDATA%\\ClearDesk\\</code> são armazenados.",
+        h2: "2. Rede e permissões",
+        p2: "Sem telemetria ou anúncios. A permissão <code>runFullTrust</code> é usada apenas para integração com a área de trabalho do Windows."
+      }
+    };
+
+    window.ClearDesktopI18n.init(NAV, function (lang) {
+      const el = document.getElementById('privacyContent');
+      if (BODY[lang]) {
+        el.innerHTML = BODY[lang];
+      } else if (EXTRA[lang]) {
+        const x = EXTRA[lang];
+        el.innerHTML = `<h1>${x.title}</h1><div class="doc-meta">${x.meta}</div><div class="highlight-box">${x.sum}</div><h2>${x.h1}</h2><p>${x.p1}</p><h2>${x.h2}</h2><p>${x.p2}</p>` + BODY.en.split('<h2>2. Where Data Is Stored</h2>')[1].replace(/^/, '<h2>2. Where Data Is Stored</h2>');
+      } else {
+        el.innerHTML = BODY.en;
+      }
+    });
+  </script>
+</body>
+</html>

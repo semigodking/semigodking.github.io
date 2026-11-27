@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearDesktop — Third-Party Software Notices</title>
+  <link rel="stylesheet" href="/cleardesktop/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/cleardesktop/" data-keep-lang>
+        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="cd_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#14B8A6"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_bg)"/>
+          <rect x="9" y="9" width="13.5" height="13.5" rx="4" fill="#FF7A2F"/>
+          <rect x="25.5" y="9" width="13.5" height="13.5" rx="4" fill="#8B5CF6"/>
+          <rect x="9" y="25.5" width="13.5" height="13.5" rx="4" fill="#FACC15"/>
+          <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4" fill="#22C55E"/>
+        </svg>
+        <span>ClearDesktop</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
+        <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+        <a class="active" href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+        <select id="langSelect" class="lang-select" aria-label="Language"></select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-card">
+      <h1 data-i18n="lic_title">Third-Party Software Notices &amp; Licenses</h1>
+      <div class="doc-meta" data-i18n="lic_meta">ClearDesktop incorporates the following open-source and platform components.</div>
+      <p data-i18n="lic_intro">We gratefully acknowledge the authors and maintainers of the libraries and SDKs below. Each component remains subject to its respective license terms.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="th_pkg">Component</th>
+            <th data-i18n="th_ver">Version</th>
+            <th data-i18n="th_lic">License</th>
+            <th data-i18n="th_src">Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>.NET Runtime &amp; Base Class Libraries</strong></td>
+            <td>9.0 / 11.0</td>
+            <td>MIT License</td>
+            <td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">dotnet/runtime</a></td>
+          </tr>
+          <tr>
+            <td><strong>Microsoft.WindowsAppSDK</strong></td>
+            <td>2.7.0</td>
+            <td>MIT License</td>
+            <td><a href="https://github.com/microsoft/WindowsAppSDK" target="_blank" rel="noopener">microsoft/WindowsAppSDK</a></td>
+          </tr>
+          <tr>
+            <td><strong>CommunityToolkit.Mvvm</strong></td>
+            <td>8.4.2</td>
+            <td>MIT License</td>
+            <td><a href="https://github.com/CommunityToolkit/dotnet" target="_blank" rel="noopener">CommunityToolkit/dotnet</a></td>
+          </tr>
+          <tr>
+            <td><strong>WinUIEx</strong></td>
+            <td>2.9.3</td>
+            <td>Apache-2.0 License</td>
+            <td><a href="https://github.com/dotMorten/WinUIEx" target="_blank" rel="noopener">dotMorten/WinUIEx</a></td>
+          </tr>
+          <tr>
+            <td><strong>Microsoft.Windows.SDK.BuildTools</strong></td>
+            <td>10.0.28000.2957</td>
+            <td>Microsoft Software License</td>
+            <td><a href="https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools" target="_blank" rel="noopener">NuGet</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 data-i18n="mit_heading">MIT License (Summary)</h2>
+      <pre>Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, subject to the above copyright notice and this
+permission notice being included in all copies or substantial portions.</pre>
+
+      <h2 data-i18n="apache_heading">Apache License, Version 2.0 (Summary)</h2>
+      <pre>Licensed under the Apache License, Version 2.0 (the "License");
+you may not use these files except in compliance with the License.
+You may obtain a copy of the License at
+    https://www.apache.org/licenses/LICENSE-2.0</pre>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 Semigod · ClearDesktop</span>
+    <div class="nav-links">
+      <a href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
+      <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script src="/cleardesktop/i18n.js"></script>
+  <script>
+    const T = {
+      en: {
+        page_title: "ClearDesktop — Third-Party Software Notices",
+        nav_overview: "Overview", nav_privacy: "Privacy Policy", nav_licenses: "Third-Party Notices",
+        lic_title: "Third-Party Software Notices & Licenses",
+        lic_meta: "ClearDesktop incorporates the following open-source and platform components.",
+        lic_intro: "We gratefully acknowledge the authors and maintainers of the libraries and SDKs below. Each component remains subject to its respective license terms.",
+        th_pkg: "Component", th_ver: "Version", th_lic: "License", th_src: "Source",
+        mit_heading: "MIT License (Text)", apache_heading: "Apache License 2.0 (Reference)"
+      },
+      "zh-Hans": {
+        page_title: "ClearDesktop — 第三方软件声明与许可",
+        nav_overview: "产品介绍", nav_privacy: "隐私说明", nav_licenses: "第三方说明",
+        lic_title: "第三方软件声明与开源许可",
+        lic_meta: "ClearDesktop 使用了以下开源组件与平台 SDK。",
+        lic_intro: "谨向以下优秀开源项目与 SDK 的作者及维护者致谢。各组件均遵循其各自的开源或软件许可协议。",
+        th_pkg: "组件名称", th_ver: "版本", th_lic: "许可协议", th_src: "项目地址",
+        mit_heading: "MIT 许可协议正文摘要", apache_heading: "Apache License 2.0 参考"
+      },
+      "zh-Hant": {
+        page_title: "ClearDesktop — 第三方軟體聲明與授權",
+        nav_overview: "產品介紹", nav_privacy: "隱私說明", nav_licenses: "第三方說明",
+        lic_title: "第三方軟體聲明與開源授權",
+        lic_meta: "ClearDesktop 使用了以下開源元件與平台 SDK。",
+        lic_intro: "謹向以下開源專案與 SDK 的作者及維護者致謝。各元件均遵循其各自的授權條款。",
+        th_pkg: "元件名稱", th_ver: "版本", th_lic: "授權條款", th_src: "專案位址",
+        mit_heading: "MIT 授權條款摘要", apache_heading: "Apache License 2.0 參考"
+      },
+      ja: {
+        page_title: "ClearDesktop — サードパーティソフトウェア通知",
+        nav_overview: "概要", nav_privacy: "プライバシーポリシー", nav_licenses: "サードパーティ通知",
+        lic_title: "サードパーティソフトウェア通知およびライセンス",
+        lic_meta: "ClearDesktop は以下のオープンソースおよびプラットフォームコンポーネントを使用しています。",
+        lic_intro: "以下のライブラリおよび SDK の作成者・メンテナーに感謝いたします。各コンポーネントはそれぞれのライセンス条件に従います。",
+        th_pkg: "コンポーネント", th_ver: "バージョン", th_lic: "ライセンス", th_src: "ソース",
+        mit_heading: "MIT ライセンス（要旨）", apache_heading: "Apache License 2.0（参照）"
+      },
+      ko: {
+        page_title: "ClearDesktop — 타사 소프트웨어 고지",
+        nav_overview: "소개", nav_privacy: "개인정보 처리방침", nav_licenses: "타사 라이선스",
+        lic_title: "타사 소프트웨어 고지 및 라이선스",
+        lic_meta: "ClearDesktop은 다음 오픈 소스 및 플랫폼 구성 요소를 포함합니다.",
+        lic_intro: "아래 라이브러리 및 SDK 제작자와 관리자에게 감사드립니다. 각 구성 요소는 해당 라이선스 약관을 따릅니다.",
+        th_pkg: "구성 요소", th_ver: "버전", th_lic: "라이선스", th_src: "출처",
+        mit_heading: "MIT 라이선스 (요약)", apache_heading: "Apache License 2.0 (참조)"
+      },
+      de: {
+        page_title: "ClearDesktop — Drittanbieter-Hinweise",
+        nav_overview: "Übersicht", nav_privacy: "Datenschutz", nav_licenses: "Drittanbieter-Hinweise",
+        lic_title: "Drittanbieter-Softwarehinweise & Lizenzen",
+        lic_meta: "ClearDesktop verwendet folgende Open-Source- und Plattformkomponenten.",
+        lic_intro: "Wir danken den Autoren und Betreuern der unten aufgeführten Bibliotheken.",
+        th_pkg: "Komponente", th_ver: "Version", th_lic: "Lizenz", th_src: "Quelle",
+        mit_heading: "MIT-Lizenz (Auszug)", apache_heading: "Apache-Lizenz 2.0 (Referenz)"
+      },
+      fr: {
+        page_title: "ClearDesktop — Licences tierces",
+        nav_overview: "Présentation", nav_privacy: "Confidentialité", nav_licenses: "Licences tierces",
+        lic_title: "Mentions et licences des logiciels tiers",
+        lic_meta: "ClearDesktop intègre les composants open source et SDK suivants.",
+        lic_intro: "Nous remercions les auteurs et mainteneurs des bibliothèques ci-dessous.",
+        th_pkg: "Composant", th_ver: "Version", th_lic: "Licence", th_src: "Source",
+        mit_heading: "Licence MIT (résumé)", apache_heading: "Licence Apache 2.0 (référence)"
+      },
+      es: {
+        page_title: "ClearDesktop — Licencias de terceros",
+        nav_overview: "Inicio", nav_privacy: "Privacidad", nav_licenses: "Licencias de terceros",
+        lic_title: "Avisos y licencias de software de terceros",
+        lic_meta: "ClearDesktop incorpora los siguientes componentes de código abierto.",
+        lic_intro: "Agradecemos a los autores y mantenedores de las siguientes bibliotecas.",
+        th_pkg: "Componente", th_ver: "Versión", th_lic: "Licencia", th_src: "Origen",
+        mit_heading: "Licencia MIT (resumen)", apache_heading: "Licencia Apache 2.0 (referencia)"
+      },
+      it: {
+        page_title: "ClearDesktop — Licenze di terze parti",
+        nav_overview: "Panoramica", nav_privacy: "Privacy", nav_licenses: "Licenze di terze parti",
+        lic_title: "Note e licenze software di terze parti",
+        lic_meta: "ClearDesktop include i seguenti componenti open source.",
+        lic_intro: "Ringraziamo gli autori e i manutentori delle librerie elencate di seguito.",
+        th_pkg: "Componente", th_ver: "Versione", th_lic: "Licenza", th_src: "Origine",
+        mit_heading: "Licenza MIT (sintesi)", apache_heading: "Licenza Apache 2.0 (riferimento)"
+      },
+      nl: {
+        page_title: "ClearDesktop — Licenties van derden",
+        nav_overview: "Overzicht", nav_privacy: "Privacybeleid", nav_licenses: "Licenties van derden",
+        lic_title: "Kennisgevingen en licenties van derden",
+        lic_meta: "ClearDesktop maakt gebruik van de volgende opensource-componenten.",
+        lic_intro: "Wij danken de auteurs en beheerders van onderstaande bibliotheken.",
+        th_pkg: "Component", th_ver: "Versie", th_lic: "Licentie", th_src: "Bron",
+        mit_heading: "MIT-licentie (samenvatting)", apache_heading: "Apache-licentie 2.0 (referentie)"
+      },
+      "pt-BR": {
+        page_title: "ClearDesktop — Licenças de Terceiros",
+        nav_overview: "Visão Geral", nav_privacy: "Privacidade", nav_licenses: "Licenças de Terceiros",
+        lic_title: "Avisos e Licenças de Software de Terceiros",
+        lic_meta: "O ClearDesktop utiliza os seguintes componentes de código aberto.",
+        lic_intro: "Agradecemos aos autores e mantenedores das bibliotecas abaixo.",
+        th_pkg: "Componente", th_ver: "Versão", th_lic: "Licença", th_src: "Origem",
+        mit_heading: "Licença MIT (resumo)", apache_heading: "Licença Apache 2.0 (referência)"
+      }
+    };
+    window.ClearDesktopI18n.init(T);
+  </script>
+</body>
+</html>
