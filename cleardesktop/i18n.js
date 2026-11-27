@@ -61,7 +61,7 @@
       }
 
       function apply(lang) {
-        const dict = translations[lang] || translations['zh-Hans'] && lang.startsWith('zh') ? translations['zh-Hans'] : (translations[lang] || translations['en']);
+        const dict = translations[lang] || (lang.startsWith('zh') ? translations['zh-Hans'] : null) || translations['en'];
         const fallback = translations['en'] || {};
         document.documentElement.lang = lang;
 
