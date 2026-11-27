@@ -1,83 +1,329 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Your awesome title | Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description.</title>
-<meta name="generator" content="Jekyll v4.3.3" />
-<meta property="og:title" content="Your awesome title" />
-<meta property="og:locale" content="en_US" />
-<meta name="description" content="Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description." />
-<meta property="og:description" content="Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description." />
-<link rel="canonical" href="/" />
-<meta property="og:url" content="/" />
-<meta property="og:site_name" content="Your awesome title" />
-<meta property="og:type" content="website" />
-<meta name="twitter:card" content="summary" />
-<meta property="twitter:title" content="Your awesome title" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","description":"Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description.","headline":"Your awesome title","name":"Your awesome title","url":"/"}</script>
-<!-- End Jekyll SEO tag -->
-<link rel="stylesheet" href="/assets/main.css"><link type="application/atom+xml" rel="alternate" href="/feed.xml" title="Your awesome title" /></head>
-<body><header class="site-header" role="banner">
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>semigodking — Open Source Projects &amp; Tools</title>
+  <meta name="description" content="Open source projects by semigodking: clisesh (multi-agent CLI session hub), redsocks2 (transparent TCP/UDP proxy redirector), ClearDesktop, and cdns." />
+  <meta property="og:title" content="semigodking — Open Source Projects &amp; Tools" />
+  <meta property="og:description" content="Systems programming, networking utilities, and developer productivity tools in C, Go, and Windows native." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="/assets/home.css" />
+  <link type="application/atom+xml" rel="alternate" href="/feed.xml" title="semigodking" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">&gt;_</span>
+        <span>semigodking</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured" data-i18n="nav_featured">Featured</a>
+        <a href="#more-projects" data-i18n="nav_more">More Projects</a>
+        <a href="/cleardesktop/">ClearDesktop</a>
+        <a href="/about/" data-i18n="nav_about">About</a>
+        <a href="https://github.com/semigodking" target="_blank" rel="noopener">GitHub</a>
+        <div class="nav-controls">
+          <button id="langToggle" class="icon-btn" type="button" aria-label="Switch language">中文</button>
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">◐</button>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-  <div class="wrapper"><a class="site-title" rel="author" href="/">Your awesome title</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
-        <label for="nav-trigger">
-          <span class="menu-icon">
-            <svg viewBox="0 0 18 15" width="18px" height="15px">
-              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
-            </svg>
-          </span>
-        </label>
-
-        <div class="trigger"><a class="page-link" href="/about/">About</a></div>
-      </nav></div>
-</header>
-<main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        <div class="home"><p>Welcome to my pages!</p>
-
-<ul>
-  <li><a href="/cleardesktop/">ClearDesktop</a></li>
-  <li><a href="https://github.com/semigodking/cdns">cdns</a></li>
-  <li><a href="https://github.com/semigodking/redsocks">redsocks2</a></li>
-</ul>
-<h2 class="post-list-heading">Posts</h2>
-    <ul class="post-list"><li><span class="post-meta">Apr 15, 2024</span>
-        <h3>
-          <a class="post-link" href="/jekyll/update/2024/04/15/welcome-to-jekyll.html">
-            Welcome to Jekyll!
-          </a>
-        </h3></li></ul>
-
-    <p class="rss-subscribe">subscribe <a href="/feed.xml">via RSS</a></p></div>
-
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        <span data-i18n="hero_badge">Open Source · Systems &amp; Developer Tools</span>
       </div>
-    </main><footer class="site-footer h-card">
-  <data class="u-url" href="/"></data>
-
-  <div class="wrapper">
-
-    <h2 class="footer-heading">Your awesome title</h2>
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <ul class="contact-list">
-          <li class="p-name">Your awesome title</li><li><a class="u-email" href="mailto:your-email@example.com">your-email@example.com</a></li></ul>
+      <h1 data-i18n="hero_title">Practical tools for networking, terminals, and desktops.</h1>
+      <p class="hero-sub" data-i18n="hero_sub">
+        Hi, I'm semigodking. Here you'll find my open-source projects in C, Go, and Windows native — from transparent proxy routing and DNS utilities to AI agent CLI session management.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#featured" data-i18n="hero_cta_projects">Explore Projects</a>
+        <a class="btn" href="https://github.com/semigodking" target="_blank" rel="noopener" data-i18n="hero_cta_github">GitHub Profile ↗</a>
       </div>
+    </section>
 
-      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/jekyll"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">jekyll</span></a></li><li><a href="https://www.twitter.com/jekyllrb"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">jekyllrb</span></a></li></ul>
-</div>
-
-      <div class="footer-col footer-col-3">
-        <p>Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description.</p>
-      </div>
+    <div id="featured" class="section-head">
+      <h2 data-i18n="sec_featured_title">Featured Projects</h2>
+      <p data-i18n="sec_featured_sub">Core open-source tools actively built and maintained on GitHub</p>
     </div>
 
-  </div>
+    <section class="featured-stack">
+      <!-- clisesh -->
+      <article class="project-featured">
+        <div class="project-top">
+          <div class="project-title-wrap">
+            <h3 class="project-title">clisesh</h3>
+            <span class="pill pill-accent">Go</span>
+            <span class="pill pill-emerald" data-i18n="clisesh_badge">AI Agent CLI Hub</span>
+          </div>
+        </div>
+        <p class="project-desc" data-i18n="clisesh_desc">
+          A terminal UI for picking and resuming sessions across multiple AI agent CLIs in one place. Aggregates active and historical sessions from Kiro, Antigravity (<code>agy</code>), Claude Code, OpenAI Codex, and OpenCode with AI-generated task summaries and one-key resume.
+        </p>
 
-</footer>
+        <div class="project-body">
+          <ul class="feature-list">
+            <li data-i18n="clisesh_f1"><strong>Unified Session Hub:</strong> Discovers and aggregates sessions across Kiro, Antigravity, Claude Code, Codex, and OpenCode in a newest-first TUI.</li>
+            <li data-i18n="clisesh_f2"><strong>Smart AI Summaries:</strong> Automatically summarizes tasks via local CLI subprocesses or cloud LLM APIs; press <code>m</code> to edit descriptions inline.</li>
+            <li data-i18n="clisesh_f3"><strong>One-Key Resume &amp; Safety:</strong> Press <code>Enter</code> to resume right where you left off. Active sessions are marked with <code>●</code> and protected from accidental deletion.</li>
+            <li data-i18n="clisesh_f4"><strong>Fast Filtering &amp; Batch Ops:</strong> Real-time search across titles, summaries, and IDs with <code>/</code>, plus <code>Space</code> multi-select for batch actions.</li>
+          </ul>
+
+          <div class="code-card">
+            <div class="code-card-label">
+              <span>Quick Start</span>
+              <span>Linux / macOS</span>
+            </div>
+            <pre><span class="code-comment"># Launch TUI aggregating all agent CLIs</span>
+clisesh
+
+<span class="code-comment"># Launch for a specific provider</span>
+clisesh tui --provider kiro
+
+<span class="code-comment"># Scriptable list &amp; background summaries</span>
+clisesh list --provider all
+clisesh summarize
+clisesh config init</pre>
+          </div>
+        </div>
+
+        <div class="project-actions">
+          <div class="tag-row">
+            <span class="tag">Kiro</span>
+            <span class="tag">Antigravity</span>
+            <span class="tag">Claude Code</span>
+            <span class="tag">Codex</span>
+            <span class="tag">OpenCode</span>
+            <span class="tag">MIT</span>
+          </div>
+          <div class="link-row">
+            <a class="btn btn-sm btn-primary" href="https://github.com/semigodking/clisesh" target="_blank" rel="noopener" data-i18n="btn_github">GitHub Repo ↗</a>
+            <a class="btn btn-sm" href="https://github.com/semigodking/clisesh/releases" target="_blank" rel="noopener" data-i18n="btn_releases">Releases ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- redsocks / REDSOCKS2 -->
+      <article class="project-featured">
+        <div class="project-top">
+          <div class="project-title-wrap">
+            <h3 class="project-title">REDSOCKS2 <span style="font-weight:400;color:var(--muted);font-size:16px;">(redsocks)</span></h3>
+            <span class="pill pill-accent">C</span>
+            <span class="pill pill-amber">★ 1.2k+</span>
+          </div>
+        </div>
+        <p class="project-desc" data-i18n="redsocks_desc">
+          An enhanced fork of original <code>redsocks</code> — a lightweight, system-wide transparent TCP/UDP-to-proxy redirector built for Linux (<code>iptables</code>), OpenBSD (<code>pf</code>), FreeBSD (<code>ipfw</code>), and OpenWrt routers.
+        </p>
+
+        <div class="project-body">
+          <ul class="feature-list">
+            <li data-i18n="redsocks_f1"><strong>Auto-Proxy Without Blacklists:</strong> Automatically detects and redirects blocked TCP connections through a proxy without maintaining static IP lists.</li>
+            <li data-i18n="redsocks_f2"><strong>Multi-Protocol Proxy Support:</strong> Integrated Shadowsocks (TCP &amp; UDP), SOCKS4/SOCKS5, HTTPS (HTTP CONNECT over SSL), and direct interface binding.</li>
+            <li data-i18n="redsocks_f3"><strong>High-Performance Networking:</strong> Supports Full-cone NAT traversal (Shadowsocks/SOCKS5), TCP Fast Open, <code>SO_REUSEPORT</code>, and IPv6.</li>
+            <li data-i18n="redsocks_f4"><strong>DNS Over TCP &amp; Embedded Ready:</strong> Redirects UDP DNS queries via TCP (<code>tcpdns</code>) and builds cleanly with OpenSSL or mbedTLS for OpenWrt.</li>
+          </ul>
+
+          <div class="code-card">
+            <div class="code-card-label">
+              <span>Build Options</span>
+              <span>libevent2 + OpenSSL / mbedTLS</span>
+            </div>
+            <pre><span class="code-comment"># Standard Linux build (OpenSSL)</span>
+make
+
+<span class="code-comment"># Build with mbedTLS or static binary</span>
+make USE_CRYPTO_MBEDTLS=true
+make ENABLE_STATIC=true
+
+<span class="code-comment"># Enable HTTPS proxy support</span>
+make ENABLE_HTTPS_PROXY=true</pre>
+          </div>
+        </div>
+
+        <div class="project-actions">
+          <div class="tag-row">
+            <span class="tag">iptables / pf / ipfw</span>
+            <span class="tag">Shadowsocks</span>
+            <span class="tag">SOCKS5</span>
+            <span class="tag">OpenWrt</span>
+            <span class="tag">IPv6</span>
+          </div>
+          <div class="link-row">
+            <a class="btn btn-sm btn-primary" href="https://github.com/semigodking/redsocks" target="_blank" rel="noopener" data-i18n="btn_github">GitHub Repo ↗</a>
+            <a class="btn btn-sm" href="https://github.com/semigodking/redsocks/wiki" target="_blank" rel="noopener" data-i18n="btn_wiki">Chinese Wiki ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div id="more-projects" class="section-head">
+      <h2 data-i18n="sec_more_title">More Projects</h2>
+      <p data-i18n="sec_more_sub">Desktop utilities and networking experiments</p>
+    </div>
+
+    <section class="grid-2">
+      <article class="card">
+        <div>
+          <h3>
+            <span>ClearDesktop</span>
+            <span class="pill">Windows</span>
+          </h3>
+          <p data-i18n="cd_desc">
+            A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory. 100% offline with zero telemetry.
+          </p>
+        </div>
+        <div class="link-row">
+          <a class="btn btn-sm btn-primary" href="/cleardesktop/" data-i18n="btn_visit_page">Product Page →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>
+            <span>cdns</span>
+            <span class="pill pill-accent">C</span>
+            <span class="pill">★ 75</span>
+          </h3>
+          <p data-i18n="cdns_desc">
+            CureDNS — an experimental tool to cure poisoned DNS responses using fast upstream DNS servers without requiring a VPN. Builds with CMake or Makefile on Linux, OpenWrt, and FreeBSD.
+          </p>
+        </div>
+        <div class="link-row">
+          <a class="btn btn-sm" href="https://github.com/semigodking/cdns" target="_blank" rel="noopener" data-i18n="btn_github">GitHub Repo ↗</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 semigodking</span>
+    <div class="footer-links">
+      <a href="https://github.com/semigodking" target="_blank" rel="noopener">GitHub</a>
+      <a href="/cleardesktop/">ClearDesktop</a>
+      <a href="/about/" data-i18n="nav_about">About</a>
+      <a href="/feed.xml">RSS</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const T = {
+        en: {
+          nav_featured: "Featured",
+          nav_more: "More Projects",
+          nav_about: "About",
+          hero_badge: "Open Source · Systems & Developer Tools",
+          hero_title: "Practical tools for networking, terminals, and desktops.",
+          hero_sub: "Hi, I'm semigodking. Here you'll find my open-source projects in C, Go, and Windows native — from transparent proxy routing and DNS utilities to AI agent CLI session management.",
+          hero_cta_projects: "Explore Projects",
+          hero_cta_github: "GitHub Profile ↗",
+          sec_featured_title: "Featured Projects",
+          sec_featured_sub: "Core open-source tools actively built and maintained on GitHub",
+          clisesh_badge: "AI Agent CLI Hub",
+          clisesh_desc: "A terminal UI for picking and resuming sessions across multiple AI agent CLIs in one place. Aggregates active and historical sessions from Kiro, Antigravity (<code>agy</code>), Claude Code, OpenAI Codex, and OpenCode with AI-generated task summaries and one-key resume.",
+          clisesh_f1: "<strong>Unified Session Hub:</strong> Discovers and aggregates sessions across Kiro, Antigravity, Claude Code, Codex, and OpenCode in a newest-first TUI.",
+          clisesh_f2: "<strong>Smart AI Summaries:</strong> Automatically summarizes tasks via local CLI subprocesses or cloud LLM APIs; press <code>m</code> to edit descriptions inline.",
+          clisesh_f3: "<strong>One-Key Resume &amp; Safety:</strong> Press <code>Enter</code> to resume right where you left off. Active sessions are marked with <code>●</code> and protected from accidental deletion.",
+          clisesh_f4: "<strong>Fast Filtering &amp; Batch Ops:</strong> Real-time search across titles, summaries, and IDs with <code>/</code>, plus <code>Space</code> multi-select for batch actions.",
+          redsocks_desc: "An enhanced fork of original <code>redsocks</code> — a lightweight, system-wide transparent TCP/UDP-to-proxy redirector built for Linux (<code>iptables</code>), OpenBSD (<code>pf</code>), FreeBSD (<code>ipfw</code>), and OpenWrt routers.",
+          redsocks_f1: "<strong>Auto-Proxy Without Blacklists:</strong> Automatically detects and redirects blocked TCP connections through a proxy without maintaining static IP lists.",
+          redsocks_f2: "<strong>Multi-Protocol Proxy Support:</strong> Integrated Shadowsocks (TCP &amp; UDP), SOCKS4/SOCKS5, HTTPS (HTTP CONNECT over SSL), and direct interface binding.",
+          redsocks_f3: "<strong>High-Performance Networking:</strong> Supports Full-cone NAT traversal (Shadowsocks/SOCKS5), TCP Fast Open, <code>SO_REUSEPORT</code>, and IPv6.",
+          redsocks_f4: "<strong>DNS Over TCP &amp; Embedded Ready:</strong> Redirects UDP DNS queries via TCP (<code>tcpdns</code>) and builds cleanly with OpenSSL or mbedTLS for OpenWrt.",
+          sec_more_title: "More Projects",
+          sec_more_sub: "Desktop utilities and networking experiments",
+          cd_desc: "A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory. 100% offline with zero telemetry.",
+          cdns_desc: "CureDNS — an experimental tool to cure poisoned DNS responses using fast upstream DNS servers without requiring a VPN. Builds with CMake or Makefile on Linux, OpenWrt, and FreeBSD.",
+          btn_github: "GitHub Repo ↗",
+          btn_releases: "Releases ↗",
+          btn_wiki: "Chinese Wiki ↗",
+          btn_visit_page: "Product Page →"
+        },
+        zh: {
+          nav_featured: "精选项目",
+          nav_more: "更多项目",
+          nav_about: "关于",
+          hero_badge: "开源项目 · 系统工具与开发效率",
+          hero_title: "专注网络代理、终端工具与桌面效率的实用开源软件。",
+          hero_sub: "你好，我是 semigodking。这里收录了我使用 C、Go 与 Windows 原生技术开发的开源项目——涵盖透明代理转发、DNS 治理以及多 AI Agent CLI 会话管理。",
+          hero_cta_projects: "浏览项目",
+          hero_cta_github: "GitHub 主页 ↗",
+          sec_featured_title: "精选项目",
+          sec_featured_sub: "重点介绍与持续维护的核心开源工具",
+          clisesh_badge: "AI Agent 会话中心",
+          clisesh_desc: "一个终端 TUI 工具，用于在单一界面中检索并一键恢复多个 AI Agent CLI 的工作会话。自动聚合 Kiro、Antigravity (<code>agy</code>)、Claude Code、OpenAI Codex 与 OpenCode 的活跃及历史会话，支持 AI 自动摘要与单键接管恢复。",
+          clisesh_f1: "<strong>统一会话中心：</strong>自动发现并按时间倒序聚合 Kiro、Antigravity、Claude Code、Codex 与 OpenCode 会话。",
+          clisesh_f2: "<strong>智能任务摘要：</strong>支持通过本地 CLI 子进程或云端 LLM API 自动生成任务摘要，按 <code>m</code> 可随时手动编辑说明。",
+          clisesh_f3: "<strong>一键恢复与活跃保护：</strong>选中会话按 <code>Enter</code> 即可无缝恢复上下文；正在运行的会话会标记 <code>●</code> 并防止误删。",
+          clisesh_f4: "<strong>实时过滤与批量操作：</strong>按 <code>/</code> 实时搜索标题、摘要与 ID，使用 <code>Space</code> 多选执行批量摘要或清理。",
+          redsocks_desc: "基于原版 <code>redsocks</code> 的增强分支（REDSOCKS2）——面向 Linux (<code>iptables</code>)、OpenBSD (<code>pf</code>)、FreeBSD (<code>ipfw</code>) 与 OpenWrt 路由器的轻量级系统级 TCP/UDP 透明代理转发器。",
+          redsocks_f1: "<strong>免黑名单自动代理：</strong>无需维护静态 IP 黑名单，自动识别被阻断的 TCP 连接并切换至代理转发。",
+          redsocks_f2: "<strong>多协议原生支持：</strong>内置 Shadowsocks（TCP 与 UDP）、SOCKS4/SOCKS5、HTTPS（HTTP CONNECT over SSL）及指定网卡绑定直连。",
+          redsocks_f3: "<strong>高性能网络特性：</strong>支持 Full-cone NAT 穿透（Shadowsocks/SOCKS5）、TCP Fast Open、<code>SO_REUSEPORT</code> 与 IPv6。",
+          redsocks_f4: "<strong>DNS 转 TCP 与嵌入式友好：</strong>支持将 UDP DNS 查询转为 TCP 转发（<code>tcpdns</code>），兼容 OpenSSL 与 mbedTLS，便于 OpenWrt 交叉编译。",
+          sec_more_title: "更多项目",
+          sec_more_sub: "桌面工具与网络实验项目",
+          cd_desc: "轻量、贴近 Windows 原生手感的桌面图标分组整理工具，支持桌面分组卡片、每屏独立分页与多屏拓扑布局记忆。100% 本地离线运行，零遥测。",
+          cdns_desc: "CureDNS —— 无需 VPN、通过高速上游 DNS 服务器修复 DNS 污染的实验性工具，支持 Linux、OpenWrt 与 FreeBSD。",
+          btn_github: "GitHub 仓库 ↗",
+          btn_releases: "下载发布版 ↗",
+          btn_wiki: "中文文档 Wiki ↗",
+          btn_visit_page: "访问介绍页 →"
+        }
+      };
+
+      const langBtn = document.getElementById("langToggle");
+      const themeBtn = document.getElementById("themeToggle");
+
+      function detectInitialLang() {
+        const saved = localStorage.getItem("home_lang");
+        if (saved === "en" || saved === "zh") return saved;
+        return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+      }
+
+      let currentLang = detectInitialLang();
+
+      function applyLang(lang) {
+        currentLang = lang;
+        localStorage.setItem("home_lang", lang);
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+        const dict = T[lang];
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.innerHTML = dict[key];
+        });
+        langBtn.textContent = lang === "zh" ? "EN" : "中文";
+      }
+
+      langBtn.addEventListener("click", () => {
+        applyLang(currentLang === "zh" ? "en" : "zh");
+      });
+
+      const savedTheme = localStorage.getItem("home_theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+
+      themeBtn.addEventListener("click", () => {
+        const isDark =
+          document.documentElement.getAttribute("data-theme") === "dark" ||
+          (!document.documentElement.getAttribute("data-theme") &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        const next = isDark ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("home_theme", next);
+      });
+
+      applyLang(currentLang);
+    })();
+  </script>
 </body>
-
 </html>
