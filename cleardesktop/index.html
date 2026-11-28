@@ -86,7 +86,47 @@
         <p data-i18n="f6_desc">No network requests, no analytics, no ads, and no cloud uploads. All layouts stay strictly on your local PC.</p>
       </div>
     </section>
+
+    <h2 class="section-heading" data-i18n="cmp_heading">Why ClearDesktop vs. Native Windows Desktop?</h2>
+    <section class="compare-grid">
+      <div class="compare-card">
+        <h3 data-i18n="c1_title">Cluttered Single Grid → Visual Groups &amp; One-Click Clean</h3>
+        <p data-i18n="c1_desc">The native desktop only gives you one flat grid where files quickly pile up. ClearDesktop organizes shortcuts and files into resizable translucent groups with in-place expansion (+N) and one-click smart categorization—while real files stay untouched on disk.</p>
+      </div>
+      <div class="compare-card">
+        <h3 data-i18n="c2_title">Messy Multi-Monitor Shifts → Independent Paging &amp; Topology Memory</h3>
+        <p data-i18n="c2_desc">Windows scrambles icons whenever you plug or unplug an external display. ClearDesktop gives each physical monitor its own independent pages and remembers separate layouts and DPI scaling for every display combination.</p>
+      </div>
+      <div class="compare-card">
+        <h3 data-i18n="c3_title">Fear of Losing Icons → Non-Destructive Desktop Layer</h3>
+        <p data-i18n="c3_desc">Unlike tools that hide native icons and leave an empty desktop if terminated, ClearDesktop keeps native icons intact underneath its wallpaper layer and restores the native desktop immediately on exit or shutdown.</p>
+      </div>
+      <div class="compare-card">
+        <h3 data-i18n="c4_title">Half-Baked Menus → Full Explorer Integration &amp; Sync</h3>
+        <p data-i18n="c4_desc">Keep real Windows 10/11 right-click menus (including New, Terminal, and Shell extensions), Explorer hidden-items &amp; file-extension sync, Ctrl+Z layout undo, and full keyboard navigation—with zero telemetry.</p>
+      </div>
+    </section>
+
+    <h2 class="section-heading" data-i18n="shots_heading">Screenshots</h2>
+    <section class="screenshots">
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_1.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win11_1.jpg" alt="ClearDesktop on Windows 11 with groups and native context menu" loading="lazy" />
+        <figcaption data-i18n="s1_cap">Windows 11 — Translucent folder groups, +N overflow badge, and native Win11 context menu.</figcaption>
+      </figure>
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_2.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win11_2.jpg" alt="ClearDesktop Page 2 with floating dot pager" loading="lazy" />
+        <figcaption data-i18n="s2_cap">Per-Monitor Paging — Independent pages with floating pill indicator at the bottom.</figcaption>
+      </figure>
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win10_1.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win10_1.jpg" alt="ClearDesktop on Windows 10" loading="lazy" />
+        <figcaption data-i18n="s3_cap">Windows 10 — Categorized groups (System, Dev Tools, Games, Office) with clean 16px grid alignment.</figcaption>
+      </figure>
+    </section>
   </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
 
   <footer>
     <span>© 2026 Semigod · ClearDesktop</span>
@@ -109,7 +149,20 @@
         f3_title: "Multi-Monitor Topology Memory", f3_desc: "Automatically remembers layouts and page counts for each monitor combination (e.g., laptop alone vs. docked dual monitors) with DPI-aware scaling.",
         f4_title: "Native Shell Integration", f4_desc: "Full Windows Explorer context menu, Recycle Bin, Undo, keyboard navigation, and instant restoration of the native Windows desktop on exit.",
         f5_title: "Smart Clean & Auto Arrange", f5_desc: "Organize cluttered desktops into categorized groups in one click, or lock card positions and snap cleanly to a 16px micro-grid.",
-        f6_title: "100% Offline & Zero Telemetry", f6_desc: "No network requests, no analytics, no ads, and no cloud uploads. All layouts stay strictly on your local PC."
+        f6_title: "100% Offline & Zero Telemetry", f6_desc: "No network requests, no analytics, no ads, and no cloud uploads. All layouts stay strictly on your local PC.",
+        cmp_heading: "Why ClearDesktop vs. Native Windows Desktop?",
+        c1_title: "Cluttered Single Grid → Visual Groups & One-Click Clean",
+        c1_desc: "The native desktop only gives you one flat grid where files quickly pile up. ClearDesktop organizes shortcuts and files into resizable translucent groups with in-place expansion (+N) and one-click smart categorization—while real files stay untouched on disk.",
+        c2_title: "Messy Multi-Monitor Shifts → Independent Paging & Topology Memory",
+        c2_desc: "Windows scrambles icons whenever you plug or unplug an external display. ClearDesktop gives each physical monitor its own independent pages and remembers separate layouts and DPI scaling for every display combination.",
+        c3_title: "Fear of Losing Icons → Non-Destructive Desktop Layer",
+        c3_desc: "Unlike tools that hide native icons and leave an empty desktop if terminated, ClearDesktop keeps native icons intact underneath its wallpaper layer and restores the native desktop immediately on exit or shutdown.",
+        c4_title: "Half-Baked Menus → Full Explorer Integration & Sync",
+        c4_desc: "Keep real Windows 10/11 right-click menus (including New, Terminal, and Shell extensions), Explorer hidden-items & file-extension sync, Ctrl+Z layout undo, and full keyboard navigation—with zero telemetry.",
+        shots_heading: "Screenshots",
+        s1_cap: "Windows 11 — Translucent folder groups, +N overflow badge, and native Win11 context menu.",
+        s2_cap: "Per-Monitor Paging — Independent pages with floating pill indicator at the bottom.",
+        s3_cap: "Windows 10 — Categorized groups (System, Dev Tools, Games, Office) with clean 16px grid alignment."
       },
       "zh-Hans": {
         page_title: "ClearDesktop — 轻量高效的 Windows 桌面整理工具",
@@ -121,7 +174,20 @@
         f3_title: "多屏拓扑记忆", f3_desc: "自动识别单屏/双屏/外接显示器组合并分别保存各自布局与总页数，跨屏拖拽实时适配不同 DPI 缩放比。",
         f4_title: "原生 Shell 深度集成", f4_desc: "完整保留 Windows 资源管理器右键菜单、回收站、撤销与键盘导航；退出软件即刻无损恢复原生桌面视图。",
         f5_title: "一键整理与位置锁定", f5_desc: "一键按类型智能归纳桌面图标，支持锁定分组位置与尺寸，并按 16px 微网格整齐吸附。",
-        f6_title: "纯本地运行 · 零遥测", f6_desc: "无任何网络通信、无统计分析、无广告、不上传任何数据，所有配置与布局仅保存在本机。"
+        f6_title: "纯本地运行 · 零遥测", f6_desc: "无任何网络通信、无统计分析、无广告、不上传任何数据，所有配置与布局仅保存在本机。",
+        cmp_heading: "相比 Windows 原生桌面，ClearDesktop 解决了什么痛点？",
+        c1_title: "满屏杂乱平铺 → 分组卡片收纳 + 一键智能整理",
+        c1_desc: "原生桌面只有一张平面网格，文件一多就淹没在图标海里。ClearDesktop 用可自由缩放的半透明卡片归类图标，支持 +N 溢出就地展开与一键智能分类，同时桌面真实文件原封不动。",
+        c2_title: "插拔显示器布局全乱 → 每屏独立分页 + 多屏拓扑记忆",
+        c2_desc: "原生桌面没有分页，外接显示器一插一拔图标就全被挤乱。ClearDesktop 为每台显示器提供独立分页，并为每种屏幕组合分别记住布局、页数与不同 DPI 缩放。",
+        c3_title: "怕隐藏原生图标后桌面变空 → 无损底层嵌入，退出即还原",
+        c3_desc: "传统工具隐藏原生图标后一旦崩溃就只剩空桌面。ClearDesktop 始终保持原生图标完好无损，仅以壁纸层覆盖防重叠，退出或关机注销瞬间恢复原生桌面。",
+        c4_title: "假右键功能残缺 → 完整原生 Shell 联动 + 隐私零联网",
+        c4_desc: "完整支持 Win10/Win11 原生右键菜单（含“新建”、终端及扩展）、资源管理器“隐藏项目/扩展名”实时同步、Ctrl+Z 撤销与方向键导航，且 100% 离线。",
+        shots_heading: "界面预览",
+        s1_cap: "Windows 11 — 半透明分组卡片、+N 溢出角标与原生 Win11 风格右键菜单。",
+        s2_cap: "每屏独立分页 — 底部胶囊圆点指示器，支持滚轮与边缘驻留跨页。",
+        s3_cap: "Windows 10 — 按系统、开发工具、游戏、办公等自动归类并整齐对齐。"
       },
       "zh-Hant": {
         page_title: "ClearDesktop — 輕量高效的 Windows 桌面整理工具",
@@ -133,7 +199,20 @@
         f3_title: "多螢幕拓撲記憶", f3_desc: "自動識別單螢幕／雙螢幕／外接顯示器組合並分別儲存各自佈局與總頁數，跨螢幕拖曳即時適配不同 DPI 縮放比。",
         f4_title: "原生 Shell 深度整合", f4_desc: "完整保留 Windows 檔案總管右鍵選單、資源回收筒、復原與鍵盤導覽；結束軟體即刻無損恢復原生桌面檢視。",
         f5_title: "一鍵整理與位置鎖定", f5_desc: "一鍵依類型智慧歸納桌面圖示，支援鎖定分組位置與尺寸，並依 16px 微網格整齊吸附。",
-        f6_title: "純本機執行 · 零遙測", f6_desc: "無任何網路連線、無統計分析、無廣告、不上傳任何資料，所有設定與佈局僅儲存在本機。"
+        f6_title: "純本機執行 · 零遙測", f6_desc: "無任何網路連線、無統計分析、無廣告、不上傳任何資料，所有設定與佈局僅儲存在本機。",
+        cmp_heading: "相比 Windows 原生桌面，ClearDesktop 解決了什麼痛點？",
+        c1_title: "滿屏雜亂平鋪 → 分組卡片收納 + 一鍵智慧整理",
+        c1_desc: "原生桌面只有單一平面網格，檔案一多便難以尋找。ClearDesktop 以半透明分組卡片歸納圖示，支援 +N 就地展開與一鍵分類，實體檔案完全同步不受影響。",
+        c2_title: "插拔螢幕佈局大亂 → 每螢幕獨立分頁 + 多螢幕拓撲記憶",
+        c2_desc: "外接螢幕切換時原生圖示經常被打亂。ClearDesktop 為每台顯示器提供獨立分頁，並為每種螢幕組合記憶佈局與 DPI 縮放。",
+        c3_title: "擔心隱藏原生圖示變空桌面 → 無損底層嵌入，結束即還原",
+        c3_desc: "ClearDesktop 保持系統原生圖示完好無損，僅以桌布層覆蓋防重疊，正常結束或關機即刻恢復原生桌面。",
+        c4_title: "完整原生 Shell 聯動 · 100% 離線",
+        c4_desc: "保留 Win10/Win11 原生右鍵選單、檔案總管「隱藏項目／副檔名」即時同步、Ctrl+Z 復原與鍵盤導覽，無任何網路請求。",
+        shots_heading: "介面預覽",
+        s1_cap: "Windows 11 — 半透明分組卡片、+N 溢出標記與原生 Win11 右鍵選單。",
+        s2_cap: "每螢幕獨立分頁 — 底部膠囊圓點指示器，支援滾輪與邊緣停留翻頁。",
+        s3_cap: "Windows 10 — 依系統、開發工具、遊戲、辦公等自動歸納並整齊對齊。"
       },
       ja: {
         page_title: "ClearDesktop — Windows デスクトップ整理ツール",
@@ -233,6 +312,21 @@
       }
     };
     window.ClearDesktopI18n.init(T);
+
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      document.querySelectorAll('.shot-card[data-shot]').forEach(card => {
+        card.addEventListener('click', () => {
+          lbImg.src = card.getAttribute('data-shot');
+          lb.classList.add('open');
+        });
+      });
+      lb.addEventListener('click', () => lb.classList.remove('open'));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') lb.classList.remove('open');
+      });
+    })();
   </script>
 </body>
 </html>

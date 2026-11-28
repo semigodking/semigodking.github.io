@@ -65,7 +65,7 @@
     const BODY = {
       "zh-Hans": `
         <h1>ClearDesktop 隐私说明</h1>
-        <div class="doc-meta">最后更新：2026-11-26 · 适用版本：1.2.0 及以后</div>
+        <div class="doc-meta">最后更新：2026-11-28 · 适用版本：1.3.0 及以后</div>
         <div class="highlight-box"><strong>简要说明：ClearDesktop 不进行任何网络通信，不收集、不上传、不共享任何数据。</strong><br/>应用处理的全部信息都保存在您自己电脑的本地目录中，从不离开您的设备，开发者也无法访问。</div>
         <h2>一、应用处理哪些信息</h2>
         <p>为了把桌面图标组织成分组并记住多屏布局，ClearDesktop 仅在本机读取和保存以下信息：</p>
@@ -75,7 +75,7 @@
             <tr><td>桌面项目信息</td><td>桌面目录中文件与文件夹的路径、名称</td><td>在分组卡片中显示图标，并记住所属分组</td></tr>
             <tr><td>布局信息</td><td>分组位置、尺寸、页码、每屏总页数、锁定状态与排序</td><td>重启后完整恢复您的桌面布局</td></tr>
             <tr><td>显示器配置</td><td>各显示器的分辨率、位置、工作区范围</td><td>多显示器下为每套屏幕组合分别记住布局</td></tr>
-            <tr><td>偏好设置</td><td>界面语言、图标大小、是否开机自启、是否隐藏原生图标</td><td>保存您的使用偏好</td></tr>
+            <tr><td>偏好设置</td><td>界面语言、图标大小、是否开机自启</td><td>保存您的使用偏好</td></tr>
             <tr><td>诊断日志</td><td>运行事件与错误（可能包含被操作的文件路径）</td><td>本地排查问题</td></tr>
           </tbody>
         </table>
@@ -92,14 +92,14 @@
         <h2>四、系统权限与原生桌面说明</h2>
         <ul>
           <li><strong>完全信任权限（<code>runFullTrust</code>）</strong>：用于嵌入 Windows 桌面层（WorkerW）、调用 Windows Shell 获取原生右键菜单与图标，以及管理桌面目录文件，绝不用于网络通信或访问无关个人数据。</li>
-          <li><strong>隐藏原生桌面图标</strong>：仅用于避免图标重叠，默认不强行锁定；应用正常退出、注销或关机时会自动恢复原生图标。</li>
+          <li><strong>原生桌面无损兼容</strong>：ClearDesktop 不会隐藏或修改 Windows 原生桌面图标，而是由桌面层内的壁纸图层覆盖防重叠；应用正常退出、注销或关机时自动清理宿主层并恢复原生桌面交互。</li>
         </ul>
         <h2>五、如何删除您的数据</h2>
         <p>在“设置 → 应用”中卸载 ClearDesktop，并手动删除 <code>%APPDATA%\\ClearDesk\\</code> 目录即可清除全部配置与日志；卸载不会影响您桌面上的任何文件。</p>
       `,
       "zh-Hant": `
         <h1>ClearDesktop 隱私說明</h1>
-        <div class="doc-meta">最後更新：2026-11-26 · 適用版本：1.2.0 及以後</div>
+        <div class="doc-meta">最後更新：2026-11-28 · 適用版本：1.3.0 及以後</div>
         <div class="highlight-box"><strong>簡要說明：ClearDesktop 不進行任何網路通訊，不收集、不上傳、不共享任何資料。</strong><br/>應用程式處理的所有資訊皆儲存在您本機目錄中，從不離開您的裝置，開發者亦無法存取。</div>
         <h2>一、應用程式處理哪些資訊</h2>
         <table>
@@ -108,7 +108,7 @@
             <tr><td>桌面項目資訊</td><td>桌面目錄中檔案與資料夾的路徑、名稱</td><td>在分組卡片中顯示圖示並記錄所屬分組</td></tr>
             <tr><td>佈局資訊</td><td>分組位置、尺寸、頁碼、每螢幕總頁數、鎖定狀態與排序</td><td>重新啟動後恢復桌面佈局</td></tr>
             <tr><td>顯示器設定</td><td>各顯示器的解析度、位置與工作區範圍</td><td>多螢幕環境下分別記住每組螢幕配置</td></tr>
-            <tr><td>偏好設定</td><td>介面語言、圖示大小、開機自啟、是否隱藏原生圖示</td><td>儲存您的使用偏好</td></tr>
+            <tr><td>偏好設定</td><td>介面語言、圖示大小、開機自啟</td><td>儲存您的使用偏好</td></tr>
             <tr><td>診斷日誌</td><td>執行事件與錯誤（可能含操作檔案路徑）</td><td>本機問題排查</td></tr>
           </tbody>
         </table>
@@ -121,7 +121,7 @@
       `,
       en: `
         <h1>ClearDesktop Privacy Policy</h1>
-        <div class="doc-meta">Last updated: 2026-11-26 · Applies to version 1.2.0 and later</div>
+        <div class="doc-meta">Last updated: 2026-11-28 · Applies to version 1.3.0 and later</div>
         <div class="highlight-box"><strong>Summary: ClearDesktop makes zero network requests and never collects, uploads, or shares any data.</strong><br/>All information processed by the app stays locally on your PC and never leaves your device.</div>
         <h2>1. Information Processed Locally</h2>
         <p>To organize desktop icons into groups and remember multi-monitor layouts, ClearDesktop reads and stores only:</p>
@@ -131,7 +131,7 @@
             <tr><td>Desktop Items</td><td>File and folder paths/names in your Desktop directory</td><td>Display icons inside groups and remember group membership</td></tr>
             <tr><td>Layout Data</td><td>Group positions, sizes, page indices, per-monitor page counts, lock &amp; sort state</td><td>Restore your desktop layout across restarts</td></tr>
             <tr><td>Display Topology</td><td>Monitor resolutions, coordinates, and work areas</td><td>Remember independent layouts per monitor setup</td></tr>
-            <tr><td>Preferences</td><td>UI language, icon size, auto-start, native icon visibility</td><td>Persist your preferences</td></tr>
+            <tr><td>Preferences</td><td>UI language, icon size, auto-start</td><td>Persist your preferences</td></tr>
             <tr><td>Diagnostics</td><td>Local runtime events and errors (may include file paths)</td><td>Local troubleshooting</td></tr>
           </tbody>
         </table>
@@ -145,7 +145,7 @@
         <h2>3. Network &amp; Third-Party Sharing</h2>
         <p><strong>Nothing is sent anywhere.</strong> ClearDesktop has no telemetry, analytics, crash reporting, ads, or network permissions.</p>
         <h2>4. System Capabilities</h2>
-        <p>The app declares <code>runFullTrust</code> solely to embed into the Windows desktop layer (<code>WorkerW</code>), invoke Windows Shell context menus/icons, and manage files on your Desktop. Exiting ClearDesktop automatically restores the native Windows desktop view.</p>
+        <p>The app declares <code>runFullTrust</code> solely to embed into the Windows desktop layer (<code>WorkerW</code>), invoke Windows Shell context menus/icons, and manage files on your Desktop. ClearDesktop never hides or alters native Windows desktop icons (its wallpaper layer renders cleanly above them), and exiting automatically restores the native desktop view.</p>
         <h2>5. Deleting Your Data</h2>
         <p>Uninstall ClearDesktop via Windows Settings and delete <code>%APPDATA%\\ClearDesk\\</code>. Your actual desktop files are never deleted by uninstalling.</p>
       `
