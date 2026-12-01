@@ -4,24 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ClearDesktop — Third-Party Software Notices</title>
+  <meta name="description" content="Third-party open-source software notices and licenses used in ClearDesktop." />
+  <meta property="og:title" content="ClearDesktop — Third-Party Software Notices" />
+  <meta property="og:description" content="Open-source components and platform SDK licenses used in ClearDesktop." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='2' y='2' width='44' height='44' rx='11' fill='%230284c7'/%3E%3Crect x='9' y='9' width='13.5' height='13.5' rx='4' fill='%23FF7A2F'/%3E%3Crect x='25.5' y='9' width='13.5' height='13.5' rx='4' fill='%238B5CF6'/%3E%3Crect x='9' y='25.5' width='13.5' height='13.5' rx='4' fill='%23FACC15'/%3E%3Crect x='25.5' y='25.5' width='13.5' height='13.5' rx='4' fill='%2322C55E'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/cleardesktop/style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/cleardesktop/" data-keep-lang>
-        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 128 128" fill="none" aria-hidden="true">
           <defs>
-            <linearGradient id="cd_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#38BDF8"/>
-              <stop offset="100%" stop-color="#14B8A6"/>
+            <linearGradient id="cd_bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#EEF2F6"/>
+              <stop offset="100%" stop-color="#D7DFE9"/>
             </linearGradient>
           </defs>
-          <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_bg)"/>
-          <rect x="9" y="9" width="13.5" height="13.5" rx="4" fill="#FF7A2F"/>
-          <rect x="25.5" y="9" width="13.5" height="13.5" rx="4" fill="#8B5CF6"/>
-          <rect x="9" y="25.5" width="13.5" height="13.5" rx="4" fill="#FACC15"/>
-          <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4" fill="#22C55E"/>
+          <rect x="6" y="6" width="116" height="116" rx="27" fill="#F8FAFC" stroke="#AEBAC8" stroke-width="4"/>
+          <rect x="11" y="11" width="106" height="106" rx="22" fill="url(#cd_bg)" stroke="#FFFFFF" stroke-width="2"/>
+          <rect x="22" y="22" width="38" height="38" rx="10.5" fill="#FF7A2F"/>
+          <rect x="68" y="22" width="38" height="38" rx="10.5" fill="#8B5CF6"/>
+          <rect x="22" y="68" width="38" height="38" rx="10.5" fill="#FACC15"/>
+          <rect x="68" y="68" width="38" height="38" rx="10.5" fill="#22C55E"/>
         </svg>
         <span>ClearDesktop</span>
       </a>
@@ -40,50 +45,52 @@
       <div class="doc-meta" data-i18n="lic_meta">ClearDesktop incorporates the following open-source and platform components.</div>
       <p data-i18n="lic_intro">We gratefully acknowledge the authors and maintainers of the libraries and SDKs below. Each component remains subject to its respective license terms.</p>
 
-      <table>
-        <thead>
-          <tr>
-            <th data-i18n="th_pkg">Component</th>
-            <th data-i18n="th_ver">Version</th>
-            <th data-i18n="th_lic">License</th>
-            <th data-i18n="th_src">Source</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>.NET Runtime &amp; Base Class Libraries</strong></td>
-            <td>9.0 / 11.0</td>
-            <td>MIT License</td>
-            <td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">dotnet/runtime</a></td>
-          </tr>
-          <tr>
-            <td><strong>Microsoft.WindowsAppSDK</strong></td>
-            <td>2.7.0</td>
-            <td>MIT License</td>
-            <td><a href="https://github.com/microsoft/WindowsAppSDK" target="_blank" rel="noopener">microsoft/WindowsAppSDK</a></td>
-          </tr>
-          <tr>
-            <td><strong>CommunityToolkit.Mvvm</strong></td>
-            <td>8.4.2</td>
-            <td>MIT License</td>
-            <td><a href="https://github.com/CommunityToolkit/dotnet" target="_blank" rel="noopener">CommunityToolkit/dotnet</a></td>
-          </tr>
-          <tr>
-            <td><strong>WinUIEx</strong></td>
-            <td>2.9.3</td>
-            <td>Apache-2.0 License</td>
-            <td><a href="https://github.com/dotMorten/WinUIEx" target="_blank" rel="noopener">dotMorten/WinUIEx</a></td>
-          </tr>
-          <tr>
-            <td><strong>Microsoft.Windows.SDK.BuildTools</strong></td>
-            <td>10.0.28000.2957</td>
-            <td>Microsoft Software License</td>
-            <td><a href="https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools" target="_blank" rel="noopener">NuGet</a></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="th_pkg">Component</th>
+              <th data-i18n="th_ver">Version</th>
+              <th data-i18n="th_lic">License</th>
+              <th data-i18n="th_src">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>.NET Runtime &amp; Base Class Libraries</strong></td>
+              <td>9.0 / 11.0</td>
+              <td>MIT License</td>
+              <td><a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">dotnet/runtime</a></td>
+            </tr>
+            <tr>
+              <td><strong>Microsoft.WindowsAppSDK</strong></td>
+              <td>2.7.0</td>
+              <td>MIT License</td>
+              <td><a href="https://github.com/microsoft/WindowsAppSDK" target="_blank" rel="noopener">microsoft/WindowsAppSDK</a></td>
+            </tr>
+            <tr>
+              <td><strong>CommunityToolkit.Mvvm</strong></td>
+              <td>8.4.2</td>
+              <td>MIT License</td>
+              <td><a href="https://github.com/CommunityToolkit/dotnet" target="_blank" rel="noopener">CommunityToolkit/dotnet</a></td>
+            </tr>
+            <tr>
+              <td><strong>WinUIEx</strong></td>
+              <td>2.9.3</td>
+              <td>Apache-2.0 License</td>
+              <td><a href="https://github.com/dotMorten/WinUIEx" target="_blank" rel="noopener">dotMorten/WinUIEx</a></td>
+            </tr>
+            <tr>
+              <td><strong>Microsoft.Windows.SDK.BuildTools</strong></td>
+              <td>10.0.28000.2957</td>
+              <td>Microsoft Software License</td>
+              <td><a href="https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools" target="_blank" rel="noopener">NuGet</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h2 data-i18n="mit_heading">MIT License (Summary)</h2>
+      <h2 data-i18n="mit_heading">MIT License (Text)</h2>
       <pre>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -91,7 +98,7 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, subject to the above copyright notice and this
 permission notice being included in all copies or substantial portions.</pre>
 
-      <h2 data-i18n="apache_heading">Apache License, Version 2.0 (Summary)</h2>
+      <h2 data-i18n="apache_heading">Apache License 2.0 (Reference)</h2>
       <pre>Licensed under the Apache License, Version 2.0 (the "License");
 you may not use these files except in compliance with the License.
 You may obtain a copy of the License at
@@ -104,6 +111,7 @@ You may obtain a copy of the License at
     <div class="nav-links">
       <a href="/cleardesktop/" data-keep-lang data-i18n="nav_overview">Overview</a>
       <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+      <a href="/">semigodking</a>
     </div>
   </footer>
 

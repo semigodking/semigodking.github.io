@@ -4,24 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ClearDesktop</title>
+  <meta name="description" content="ClearDesktop — A lightweight, native-feeling Windows 10/11 desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory." />
+  <meta property="og:title" content="ClearDesktop — Windows Desktop Organizer" />
+  <meta property="og:description" content="Smart folder groups, per-monitor independent paging, and multi-monitor topology memory for Windows 10/11. 100% offline." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='2' y='2' width='44' height='44' rx='11' fill='%230284c7'/%3E%3Crect x='9' y='9' width='13.5' height='13.5' rx='4' fill='%23FF7A2F'/%3E%3Crect x='25.5' y='9' width='13.5' height='13.5' rx='4' fill='%238B5CF6'/%3E%3Crect x='9' y='25.5' width='13.5' height='13.5' rx='4' fill='%23FACC15'/%3E%3Crect x='25.5' y='25.5' width='13.5' height='13.5' rx='4' fill='%2322C55E'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="/cleardesktop/style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/cleardesktop/" data-keep-lang>
-        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 128 128" fill="none" aria-hidden="true">
           <defs>
-            <linearGradient id="cd_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#38BDF8"/>
-              <stop offset="100%" stop-color="#14B8A6"/>
+            <linearGradient id="cd_bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#EEF2F6"/>
+              <stop offset="100%" stop-color="#D7DFE9"/>
             </linearGradient>
           </defs>
-          <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_bg)"/>
-          <rect x="9" y="9" width="13.5" height="13.5" rx="4" fill="#FF7A2F"/>
-          <rect x="25.5" y="9" width="13.5" height="13.5" rx="4" fill="#8B5CF6"/>
-          <rect x="9" y="25.5" width="13.5" height="13.5" rx="4" fill="#FACC15"/>
-          <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4" fill="#22C55E"/>
+          <rect x="6" y="6" width="116" height="116" rx="27" fill="#F8FAFC" stroke="#AEBAC8" stroke-width="4"/>
+          <rect x="11" y="11" width="106" height="106" rx="22" fill="url(#cd_bg)" stroke="#FFFFFF" stroke-width="2"/>
+          <rect x="22" y="22" width="38" height="38" rx="10.5" fill="#FF7A2F"/>
+          <rect x="68" y="22" width="38" height="38" rx="10.5" fill="#8B5CF6"/>
+          <rect x="22" y="68" width="38" height="38" rx="10.5" fill="#FACC15"/>
+          <rect x="68" y="68" width="38" height="38" rx="10.5" fill="#22C55E"/>
         </svg>
         <span>ClearDesktop</span>
       </a>
@@ -36,21 +41,25 @@
 
   <main class="container">
     <section class="hero">
-      <svg width="88" height="88" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <svg width="88" height="88" viewBox="0 0 128 128" fill="none" aria-hidden="true">
         <defs>
-          <linearGradient id="cd_hero" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#38BDF8"/>
-            <stop offset="100%" stop-color="#14B8A6"/>
+          <linearGradient id="cd_hero" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#EEF2F6"/>
+            <stop offset="100%" stop-color="#D7DFE9"/>
           </linearGradient>
         </defs>
-        <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#cd_hero)"/>
-        <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="10.25" stroke="rgba(255,255,255,0.38)" stroke-width="1.5"/>
-        <rect x="9" y="9" width="13.5" height="13.5" rx="4.2" fill="#FF7A2F"/>
-        <rect x="25.5" y="9" width="13.5" height="13.5" rx="4.2" fill="#8B5CF6"/>
-        <rect x="9" y="25.5" width="13.5" height="13.5" rx="4.2" fill="#FACC15"/>
-        <rect x="25.5" y="25.5" width="13.5" height="13.5" rx="4.2" fill="#22C55E"/>
+        <rect x="6" y="6" width="116" height="116" rx="27" fill="#F8FAFC" stroke="#AEBAC8" stroke-width="2.5"/>
+        <rect x="11" y="11" width="106" height="106" rx="22" fill="url(#cd_hero)" stroke="#FFFFFF" stroke-width="1.5"/>
+        <rect x="22" y="22" width="38" height="38" rx="10.5" fill="#FF7A2F"/>
+        <rect x="68" y="22" width="38" height="38" rx="10.5" fill="#8B5CF6"/>
+        <rect x="22" y="68" width="38" height="38" rx="10.5" fill="#FACC15"/>
+        <rect x="68" y="68" width="38" height="38" rx="10.5" fill="#22C55E"/>
       </svg>
       <div class="hero-text">
+        <div class="meta-pills">
+          <span class="meta-pill">Windows 10 / 11</span>
+          <span class="meta-pill subtle" data-i18n="store_badge">Microsoft Store · Coming Soon (In Review)</span>
+        </div>
         <h1 data-i18n="hero_title">ClearDesktop</h1>
         <p data-i18n="hero_sub">A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.</p>
         <div class="btn-row">
@@ -133,6 +142,7 @@
     <div class="nav-links">
       <a href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
       <a href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
+      <a href="/">semigodking</a>
     </div>
   </footer>
 
@@ -142,6 +152,7 @@
       en: {
         page_title: "ClearDesktop — Windows Desktop Organizer",
         nav_overview: "Overview", nav_privacy: "Privacy Policy", nav_licenses: "Third-Party Notices",
+        store_badge: "Microsoft Store · Coming Soon (In Review)",
         hero_title: "ClearDesktop",
         hero_sub: "A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.",
         f1_title: "Desktop Folder Groups", f1_desc: "Group loose desktop icons into sleek, resizable cards or merge two icons directly. Drag items in and out anytime—your real desktop files remain untouched.",
@@ -167,6 +178,7 @@
       "zh-Hans": {
         page_title: "ClearDesktop — 轻量高效的 Windows 桌面整理工具",
         nav_overview: "产品介绍", nav_privacy: "隐私说明", nav_licenses: "第三方说明",
+        store_badge: "Microsoft Store 独占发布 · 审核中即将上线",
         hero_title: "ClearDesktop",
         hero_sub: "轻量、贴近 Windows 原生手感的桌面图标分组整理工具：支持桌面分组卡片、每台物理屏独立分页与多屏拓扑布局记忆。",
         f1_title: "桌面分组卡片", f1_desc: "将散落图标收纳进可自由调整大小的半透明分组卡片，或直接拖放合并新建分组；随时拖入拖出，桌面真实文件完全同步。",
@@ -192,6 +204,7 @@
       "zh-Hant": {
         page_title: "ClearDesktop — 輕量高效的 Windows 桌面整理工具",
         nav_overview: "產品介紹", nav_privacy: "隱私說明", nav_licenses: "第三方說明",
+        store_badge: "Microsoft Store 獨佔發佈 · 審核中即將上線",
         hero_title: "ClearDesktop",
         hero_sub: "輕量、貼近 Windows 原生手感的桌面圖示分組整理工具：支援桌面分組卡片、每台實體螢幕獨立分頁與多螢幕拓撲佈局記憶。",
         f1_title: "桌面分組卡片", f1_desc: "將散落圖示收納進可自由調整大小的半透明分組卡片，或直接拖放合併新建分組；隨時拖入拖出，桌面真實檔案完全同步。",
@@ -217,6 +230,7 @@
       ja: {
         page_title: "ClearDesktop — Windows デスクトップ整理ツール",
         nav_overview: "概要", nav_privacy: "プライバシーポリシー", nav_licenses: "サードパーティ通知",
+        store_badge: "Microsoft Store 限定公開予定（審査中）",
         hero_title: "ClearDesktop",
         hero_sub: "スマートなフォルダグループ、モニター別の独立ページング、マルチモニター構成の記憶機能を備えた軽量な Windows デスクトップ整理アプリ。",
         f1_title: "デスクトップグループ", f1_desc: "散らばったアイコンをリサイズ可能なカードにまとめたり、アイコン同士を重ねてグループ化できます。ファイル本体はそのまま維持されます。",
@@ -229,6 +243,7 @@
       ko: {
         page_title: "ClearDesktop — Windows 바탕 화면 정리 도구",
         nav_overview: "소개", nav_privacy: "개인정보 처리방침", nav_licenses: "타사 라이선스",
+        store_badge: "Microsoft Store 출시 예정 (심사 중)",
         hero_title: "ClearDesktop",
         hero_sub: "스마트 폴더 그룹, 모니터별 독립 페이징, 다중 모니터 토폴로지 기억 기능을 갖춘 가벼운 Windows 바탕 화면 정리 앱입니다.",
         f1_title: "바탕 화면 폴더 그룹", f1_desc: "아이콘을 크기 조절 가능한 그룹 카드에 정리하거나 아이콘을 겹쳐 새 그룹을 만드세요. 실제 파일은 안전하게 동기화됩니다.",
@@ -241,6 +256,7 @@
       de: {
         page_title: "ClearDesktop — Windows-Desktop-Organizer",
         nav_overview: "Übersicht", nav_privacy: "Datenschutz", nav_licenses: "Drittanbieter-Hinweise",
+        store_badge: "Demnächst im Microsoft Store (in Prüfung)",
         hero_title: "ClearDesktop",
         hero_sub: "Ein schlanker Windows-Desktop-Organizer mit Ordnergruppen, unabhängiger Seitenverwaltung pro Monitor und Multi-Monitor-Topologie.",
         f1_title: "Desktop-Ordnergruppen", f1_desc: "Organisieren Sie Symbole in anpassbaren Gruppenkarten oder führen Sie zwei Symbole per Drag & Drop zusammen.",
@@ -253,6 +269,7 @@
       fr: {
         page_title: "ClearDesktop — Organiseur de bureau Windows",
         nav_overview: "Présentation", nav_privacy: "Confidentialité", nav_licenses: "Licences tierces",
+        store_badge: "Bientôt sur le Microsoft Store (en cours de validation)",
         hero_title: "ClearDesktop",
         hero_sub: "Un organiseur de bureau Windows léger avec groupes de dossiers, pagination indépendante par écran et mémorisation multi-écrans.",
         f1_title: "Groupes de bureau", f1_desc: "Regroupez vos icônes dans des cartes redimensionnables ou fusionnez deux icônes par glisser-déposer.",
@@ -265,6 +282,7 @@
       es: {
         page_title: "ClearDesktop — Organizador de escritorio para Windows",
         nav_overview: "Inicio", nav_privacy: "Privacidad", nav_licenses: "Licencias de terceros",
+        store_badge: "Próximamente en Microsoft Store (en revisión)",
         hero_title: "ClearDesktop",
         hero_sub: "Un organizador de escritorio ligero para Windows con grupos de carpetas, paginación independiente por monitor y memoria multi-monitor.",
         f1_title: "Grupos de escritorio", f1_desc: "Agrupa iconos en tarjetas redimensionables o combina dos iconos arrastrándolos entre sí.",
@@ -277,6 +295,7 @@
       it: {
         page_title: "ClearDesktop — Organizzatore desktop per Windows",
         nav_overview: "Panoramica", nav_privacy: "Privacy", nav_licenses: "Licenze di terze parti",
+        store_badge: "In arrivo su Microsoft Store (in revisione)",
         hero_title: "ClearDesktop",
         hero_sub: "Un organizzatore desktop leggero per Windows con gruppi di cartelle, paginazione indipendente per monitor e memoria multi-monitor.",
         f1_title: "Gruppi sul desktop", f1_desc: "Raccogli le icone in schede ridimensionabili o unisci due icone trascinandole.",
@@ -289,6 +308,7 @@
       nl: {
         page_title: "ClearDesktop — Windows Bureaublad-organizer",
         nav_overview: "Overzicht", nav_privacy: "Privacybeleid", nav_licenses: "Licenties van derden",
+        store_badge: "Binnenkort in de Microsoft Store (in beoordeling)",
         hero_title: "ClearDesktop",
         hero_sub: "Een lichte Windows-bureaubladorganizer met mapgroepen, onafhankelijke paginering per monitor en multi-monitorgeheugen.",
         f1_title: "Bureaubladgroepen", f1_desc: "Groepeer pictogrammen in aanpasbare kaarten of voeg twee pictogrammen samen.",
@@ -301,6 +321,7 @@
       "pt-BR": {
         page_title: "ClearDesktop — Organizador de Área de Trabalho do Windows",
         nav_overview: "Visão Geral", nav_privacy: "Privacidade", nav_licenses: "Licenças de Terceiros",
+        store_badge: "Em breve na Microsoft Store (em análise)",
         hero_title: "ClearDesktop",
         hero_sub: "Um organizador leve para área de trabalho do Windows com grupos de pastas, paginação independente por monitor e memória multi-monitor.",
         f1_title: "Grupos na Área de Trabalho", f1_desc: "Agrupe ícones em cartões redimensionáveis ou mescle dois ícones diretamente.",
