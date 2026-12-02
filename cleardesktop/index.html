@@ -58,18 +58,35 @@
       <div class="hero-text">
         <div class="meta-pills">
           <span class="meta-pill">Windows 10 / 11</span>
-          <span class="meta-pill subtle" data-i18n="store_badge">Microsoft Store · Coming Soon (In Review)</span>
+          <span class="meta-pill subtle" data-i18n="store_badge">Available on Microsoft Store</span>
         </div>
         <h1 data-i18n="hero_title">ClearDesktop</h1>
         <p data-i18n="hero_sub">A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
+          <a class="btn btn-primary" href="https://apps.microsoft.com/store/detail/9P2HV48FS1CG?cid=DevShareMTGPCS" target="_blank" rel="noopener" data-i18n="btn_store">Get from Microsoft Store ↗</a>
+          <a class="btn" href="/cleardesktop/privacy/" data-keep-lang data-i18n="nav_privacy">Privacy Policy</a>
           <a class="btn" href="/cleardesktop/licenses/" data-keep-lang data-i18n="nav_licenses">Third-Party Notices</a>
         </div>
       </div>
     </section>
 
-    <section class="grid">
+    <h2 class="section-heading" data-i18n="shots_heading">Screenshots</h2>
+    <section class="screenshots">
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_1.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win11_1.jpg" alt="ClearDesktop on Windows 11 with groups and native context menu" loading="lazy" />
+        <figcaption data-i18n="s1_cap">Windows 11 — Translucent folder groups, +N overflow badge, and native Win11 context menu.</figcaption>
+      </figure>
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_2.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win11_2.jpg" alt="ClearDesktop Page 2 with floating dot pager" loading="lazy" />
+        <figcaption data-i18n="s2_cap">Per-Monitor Paging — Independent pages with floating pill indicator at the bottom.</figcaption>
+      </figure>
+      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win10_1.jpg">
+        <img src="/cleardesktop/assets/screen_shot_win10_1.jpg" alt="ClearDesktop on Windows 10" loading="lazy" />
+        <figcaption data-i18n="s3_cap">Windows 10 — Categorized groups (System, Dev Tools, Games, Office) with clean 16px grid alignment.</figcaption>
+      </figure>
+    </section>
+
+    <section class="grid" style="margin-top: 28px;">
       <div class="card">
         <h3 data-i18n="f1_title">Desktop Folder Groups</h3>
         <p data-i18n="f1_desc">Group loose desktop icons into sleek, resizable cards or merge two icons directly. Drag items in and out anytime—your real desktop files remain untouched.</p>
@@ -107,29 +124,13 @@
         <p data-i18n="c2_desc">Windows scrambles icons whenever you plug or unplug an external display. ClearDesktop gives each physical monitor its own independent pages and remembers separate layouts and DPI scaling for every display combination.</p>
       </div>
       <div class="compare-card">
-        <h3 data-i18n="c3_title">Fear of Losing Icons → Non-Destructive Desktop Layer</h3>
-        <p data-i18n="c3_desc">Unlike tools that hide native icons and leave an empty desktop if terminated, ClearDesktop keeps native icons intact underneath its wallpaper layer and restores the native desktop immediately on exit or shutdown.</p>
+        <h3 data-i18n="c3_title">Win+D &amp; Taskbar Clashes → Native Desktop Layer &amp; Per-Monitor Wallpaper</h3>
+        <p data-i18n="c3_desc">Ordinary floating widgets vanish on Win+D or get covered by auto-hide/docked taskbars. ClearDesktop stays anchored to the desktop layer, adapts cleanly to any taskbar edge, and renders native Windows wallpaper independently on every monitor.</p>
       </div>
       <div class="compare-card">
         <h3 data-i18n="c4_title">Half-Baked Menus → Full Explorer Integration &amp; Sync</h3>
         <p data-i18n="c4_desc">Keep real Windows 10/11 right-click menus (including New, Terminal, and Shell extensions), Explorer hidden-items &amp; file-extension sync, Ctrl+Z layout undo, and full keyboard navigation—with zero telemetry.</p>
       </div>
-    </section>
-
-    <h2 class="section-heading" data-i18n="shots_heading">Screenshots</h2>
-    <section class="screenshots">
-      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_1.jpg">
-        <img src="/cleardesktop/assets/screen_shot_win11_1.jpg" alt="ClearDesktop on Windows 11 with groups and native context menu" loading="lazy" />
-        <figcaption data-i18n="s1_cap">Windows 11 — Translucent folder groups, +N overflow badge, and native Win11 context menu.</figcaption>
-      </figure>
-      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win11_2.jpg">
-        <img src="/cleardesktop/assets/screen_shot_win11_2.jpg" alt="ClearDesktop Page 2 with floating dot pager" loading="lazy" />
-        <figcaption data-i18n="s2_cap">Per-Monitor Paging — Independent pages with floating pill indicator at the bottom.</figcaption>
-      </figure>
-      <figure class="shot-card" data-shot="/cleardesktop/assets/screen_shot_win10_1.jpg">
-        <img src="/cleardesktop/assets/screen_shot_win10_1.jpg" alt="ClearDesktop on Windows 10" loading="lazy" />
-        <figcaption data-i18n="s3_cap">Windows 10 — Categorized groups (System, Dev Tools, Games, Office) with clean 16px grid alignment.</figcaption>
-      </figure>
     </section>
   </main>
 
@@ -152,7 +153,8 @@
       en: {
         page_title: "ClearDesktop — Windows Desktop Organizer",
         nav_overview: "Overview", nav_privacy: "Privacy Policy", nav_licenses: "Third-Party Notices",
-        store_badge: "Microsoft Store · Coming Soon (In Review)",
+        store_badge: "Available on Microsoft Store",
+        btn_store: "Get from Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "A lightweight, native-feeling Windows desktop organizer with smart folder groups, per-monitor independent paging, and multi-monitor topology memory.",
         f1_title: "Desktop Folder Groups", f1_desc: "Group loose desktop icons into sleek, resizable cards or merge two icons directly. Drag items in and out anytime—your real desktop files remain untouched.",
@@ -166,8 +168,8 @@
         c1_desc: "The native desktop only gives you one flat grid where files quickly pile up. ClearDesktop organizes shortcuts and files into resizable translucent groups with in-place expansion (+N) and one-click smart categorization—while real files stay untouched on disk.",
         c2_title: "Messy Multi-Monitor Shifts → Independent Paging & Topology Memory",
         c2_desc: "Windows scrambles icons whenever you plug or unplug an external display. ClearDesktop gives each physical monitor its own independent pages and remembers separate layouts and DPI scaling for every display combination.",
-        c3_title: "Fear of Losing Icons → Non-Destructive Desktop Layer",
-        c3_desc: "Unlike tools that hide native icons and leave an empty desktop if terminated, ClearDesktop keeps native icons intact underneath its wallpaper layer and restores the native desktop immediately on exit or shutdown.",
+        c3_title: "Win+D & Taskbar Clashes → Native Desktop Layer & Per-Monitor Wallpaper",
+        c3_desc: "Ordinary floating widgets vanish on Win+D or get covered by auto-hide/docked taskbars. ClearDesktop stays anchored to the desktop layer, adapts cleanly to any taskbar edge, and renders native Windows wallpaper independently on every monitor.",
         c4_title: "Half-Baked Menus → Full Explorer Integration & Sync",
         c4_desc: "Keep real Windows 10/11 right-click menus (including New, Terminal, and Shell extensions), Explorer hidden-items & file-extension sync, Ctrl+Z layout undo, and full keyboard navigation—with zero telemetry.",
         shots_heading: "Screenshots",
@@ -178,7 +180,8 @@
       "zh-Hans": {
         page_title: "ClearDesktop — 轻量高效的 Windows 桌面整理工具",
         nav_overview: "产品介绍", nav_privacy: "隐私说明", nav_licenses: "第三方说明",
-        store_badge: "Microsoft Store 独占发布 · 审核中即将上线",
+        store_badge: "Microsoft Store 独占发布",
+        btn_store: "前往 Microsoft Store 下载 ↗",
         hero_title: "ClearDesktop",
         hero_sub: "轻量、贴近 Windows 原生手感的桌面图标分组整理工具：支持桌面分组卡片、每台物理屏独立分页与多屏拓扑布局记忆。",
         f1_title: "桌面分组卡片", f1_desc: "将散落图标收纳进可自由调整大小的半透明分组卡片，或直接拖放合并新建分组；随时拖入拖出，桌面真实文件完全同步。",
@@ -192,8 +195,8 @@
         c1_desc: "原生桌面只有一张平面网格，文件一多就淹没在图标海里。ClearDesktop 用可自由缩放的半透明卡片归类图标，支持 +N 溢出就地展开与一键智能分类，同时桌面真实文件原封不动。",
         c2_title: "插拔显示器布局全乱 → 每屏独立分页 + 多屏拓扑记忆",
         c2_desc: "原生桌面没有分页，外接显示器一插一拔图标就全被挤乱。ClearDesktop 为每台显示器提供独立分页，并为每种屏幕组合分别记住布局、页数与不同 DPI 缩放。",
-        c3_title: "怕隐藏原生图标后桌面变空 → 无损底层嵌入，退出即还原",
-        c3_desc: "传统工具隐藏原生图标后一旦崩溃就只剩空桌面。ClearDesktop 始终保持原生图标完好无损，仅以壁纸层覆盖防重叠，退出或关机注销瞬间恢复原生桌面。",
+        c3_title: "一按 Win+D 就消失、任务栏遮挡 → 贴合桌面底层 + 多屏壁纸自适应",
+        c3_desc: "普通桌面悬浮窗按 Win+D 会被一起最小化，或被任务栏遮挡。ClearDesktop 深度贴合桌面底层，按 Win+D 稳如泰山，自动避让上下左右及自动隐藏任务栏，并为每台显示器独立还原原生壁纸。",
         c4_title: "假右键功能残缺 → 完整原生 Shell 联动 + 隐私零联网",
         c4_desc: "完整支持 Win10/Win11 原生右键菜单（含“新建”、终端及扩展）、资源管理器“隐藏项目/扩展名”实时同步、Ctrl+Z 撤销与方向键导航，且 100% 离线。",
         shots_heading: "界面预览",
@@ -204,7 +207,8 @@
       "zh-Hant": {
         page_title: "ClearDesktop — 輕量高效的 Windows 桌面整理工具",
         nav_overview: "產品介紹", nav_privacy: "隱私說明", nav_licenses: "第三方說明",
-        store_badge: "Microsoft Store 獨佔發佈 · 審核中即將上線",
+        store_badge: "Microsoft Store 獨佔發佈",
+        btn_store: "前往 Microsoft Store 下載 ↗",
         hero_title: "ClearDesktop",
         hero_sub: "輕量、貼近 Windows 原生手感的桌面圖示分組整理工具：支援桌面分組卡片、每台實體螢幕獨立分頁與多螢幕拓撲佈局記憶。",
         f1_title: "桌面分組卡片", f1_desc: "將散落圖示收納進可自由調整大小的半透明分組卡片，或直接拖放合併新建分組；隨時拖入拖出，桌面真實檔案完全同步。",
@@ -218,8 +222,8 @@
         c1_desc: "原生桌面只有單一平面網格，檔案一多便難以尋找。ClearDesktop 以半透明分組卡片歸納圖示，支援 +N 就地展開與一鍵分類，實體檔案完全同步不受影響。",
         c2_title: "插拔螢幕佈局大亂 → 每螢幕獨立分頁 + 多螢幕拓撲記憶",
         c2_desc: "外接螢幕切換時原生圖示經常被打亂。ClearDesktop 為每台顯示器提供獨立分頁，並為每種螢幕組合記憶佈局與 DPI 縮放。",
-        c3_title: "擔心隱藏原生圖示變空桌面 → 無損底層嵌入，結束即還原",
-        c3_desc: "ClearDesktop 保持系統原生圖示完好無損，僅以桌布層覆蓋防重疊，正常結束或關機即刻恢復原生桌面。",
+        c3_title: "按 Win+D 就消失、工作列遮擋 → 貼合桌面底層 + 多螢幕桌布自適應",
+        c3_desc: "一般桌面小工具按 Win+D 會被最小化或被工作列遮擋。ClearDesktop 深度貼合桌面底層，自動避讓四邊與自動隱藏工作列，並為每台顯示器獨立還原原生桌布。",
         c4_title: "完整原生 Shell 聯動 · 100% 離線",
         c4_desc: "保留 Win10/Win11 原生右鍵選單、檔案總管「隱藏項目／副檔名」即時同步、Ctrl+Z 復原與鍵盤導覽，無任何網路請求。",
         shots_heading: "介面預覽",
@@ -230,7 +234,8 @@
       ja: {
         page_title: "ClearDesktop — Windows デスクトップ整理ツール",
         nav_overview: "概要", nav_privacy: "プライバシーポリシー", nav_licenses: "サードパーティ通知",
-        store_badge: "Microsoft Store 限定公開予定（審査中）",
+        store_badge: "Microsoft Store で公開中",
+        btn_store: "Microsoft Store で入手 ↗",
         hero_title: "ClearDesktop",
         hero_sub: "スマートなフォルダグループ、モニター別の独立ページング、マルチモニター構成の記憶機能を備えた軽量な Windows デスクトップ整理アプリ。",
         f1_title: "デスクトップグループ", f1_desc: "散らばったアイコンをリサイズ可能なカードにまとめたり、アイコン同士を重ねてグループ化できます。ファイル本体はそのまま維持されます。",
@@ -243,7 +248,8 @@
       ko: {
         page_title: "ClearDesktop — Windows 바탕 화면 정리 도구",
         nav_overview: "소개", nav_privacy: "개인정보 처리방침", nav_licenses: "타사 라이선스",
-        store_badge: "Microsoft Store 출시 예정 (심사 중)",
+        store_badge: "Microsoft Store에서 제공",
+        btn_store: "Microsoft Store에서 다운로드 ↗",
         hero_title: "ClearDesktop",
         hero_sub: "스마트 폴더 그룹, 모니터별 독립 페이징, 다중 모니터 토폴로지 기억 기능을 갖춘 가벼운 Windows 바탕 화면 정리 앱입니다.",
         f1_title: "바탕 화면 폴더 그룹", f1_desc: "아이콘을 크기 조절 가능한 그룹 카드에 정리하거나 아이콘을 겹쳐 새 그룹을 만드세요. 실제 파일은 안전하게 동기화됩니다.",
@@ -256,7 +262,8 @@
       de: {
         page_title: "ClearDesktop — Windows-Desktop-Organizer",
         nav_overview: "Übersicht", nav_privacy: "Datenschutz", nav_licenses: "Drittanbieter-Hinweise",
-        store_badge: "Demnächst im Microsoft Store (in Prüfung)",
+        store_badge: "Im Microsoft Store verfügbar",
+        btn_store: "Im Microsoft Store laden ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Ein schlanker Windows-Desktop-Organizer mit Ordnergruppen, unabhängiger Seitenverwaltung pro Monitor und Multi-Monitor-Topologie.",
         f1_title: "Desktop-Ordnergruppen", f1_desc: "Organisieren Sie Symbole in anpassbaren Gruppenkarten oder führen Sie zwei Symbole per Drag & Drop zusammen.",
@@ -269,7 +276,8 @@
       fr: {
         page_title: "ClearDesktop — Organiseur de bureau Windows",
         nav_overview: "Présentation", nav_privacy: "Confidentialité", nav_licenses: "Licences tierces",
-        store_badge: "Bientôt sur le Microsoft Store (en cours de validation)",
+        store_badge: "Disponible sur le Microsoft Store",
+        btn_store: "Télécharger sur le Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Un organiseur de bureau Windows léger avec groupes de dossiers, pagination indépendante par écran et mémorisation multi-écrans.",
         f1_title: "Groupes de bureau", f1_desc: "Regroupez vos icônes dans des cartes redimensionnables ou fusionnez deux icônes par glisser-déposer.",
@@ -282,7 +290,8 @@
       es: {
         page_title: "ClearDesktop — Organizador de escritorio para Windows",
         nav_overview: "Inicio", nav_privacy: "Privacidad", nav_licenses: "Licencias de terceros",
-        store_badge: "Próximamente en Microsoft Store (en revisión)",
+        store_badge: "Disponible en Microsoft Store",
+        btn_store: "Obtener en Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Un organizador de escritorio ligero para Windows con grupos de carpetas, paginación independiente por monitor y memoria multi-monitor.",
         f1_title: "Grupos de escritorio", f1_desc: "Agrupa iconos en tarjetas redimensionables o combina dos iconos arrastrándolos entre sí.",
@@ -295,7 +304,8 @@
       it: {
         page_title: "ClearDesktop — Organizzatore desktop per Windows",
         nav_overview: "Panoramica", nav_privacy: "Privacy", nav_licenses: "Licenze di terze parti",
-        store_badge: "In arrivo su Microsoft Store (in revisione)",
+        store_badge: "Disponibile su Microsoft Store",
+        btn_store: "Scarica da Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Un organizzatore desktop leggero per Windows con gruppi di cartelle, paginazione indipendente per monitor e memoria multi-monitor.",
         f1_title: "Gruppi sul desktop", f1_desc: "Raccogli le icone in schede ridimensionabili o unisci due icone trascinandole.",
@@ -308,7 +318,8 @@
       nl: {
         page_title: "ClearDesktop — Windows Bureaublad-organizer",
         nav_overview: "Overzicht", nav_privacy: "Privacybeleid", nav_licenses: "Licenties van derden",
-        store_badge: "Binnenkort in de Microsoft Store (in beoordeling)",
+        store_badge: "Beschikbaar in de Microsoft Store",
+        btn_store: "Downloaden in Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Een lichte Windows-bureaubladorganizer met mapgroepen, onafhankelijke paginering per monitor en multi-monitorgeheugen.",
         f1_title: "Bureaubladgroepen", f1_desc: "Groepeer pictogrammen in aanpasbare kaarten of voeg twee pictogrammen samen.",
@@ -321,7 +332,8 @@
       "pt-BR": {
         page_title: "ClearDesktop — Organizador de Área de Trabalho do Windows",
         nav_overview: "Visão Geral", nav_privacy: "Privacidade", nav_licenses: "Licenças de Terceiros",
-        store_badge: "Em breve na Microsoft Store (em análise)",
+        store_badge: "Disponível na Microsoft Store",
+        btn_store: "Obter na Microsoft Store ↗",
         hero_title: "ClearDesktop",
         hero_sub: "Um organizador leve para área de trabalho do Windows com grupos de pastas, paginação independente por monitor e memória multi-monitor.",
         f1_title: "Grupos na Área de Trabalho", f1_desc: "Agrupe ícones em cartões redimensionáveis ou mescle dois ícones diretamente.",
